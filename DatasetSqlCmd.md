@@ -2,8 +2,8 @@
 
 I will throw a typical (a bit complex) sample here to start explaining.
 
-configurations are as following:
-
+example 1.1   
+    
     file.table.map=filename.substring(0\,filename.indexOf('.do'))
     schema.file = /etltest/aggr/cfg/multipleTableSchemas.txt
 
@@ -20,7 +20,7 @@ configurations are as following:
       group by date_format(MyCore_.endTime\,'HH')\, date_format(MyCore_.endTime\,'yyyy-MM-dd')\, $c
     new.table=MyCoreMerge_
 
-this command evolves from the CsvAggregateCmd, this command provide full sql capacity with following exceptions:
-1. the table name and field name (from logic schema) should be legal sql table and field name identifier, which make some char illegal, like '.'
-2. does not support udf which returns a list. this is supported by CsvAggregateCmd, like splitTimeRange example.
-3. beyond regular sql syntax, this is enhanced by idx expression, user can define the named index expression and later used in the sql, this command will expand it before executions, this simplifies the configuration and becomes mandatory when the schema is dynamic.
+this command evolves from the CsvAggregateCmd, providing full sql capacity with following exceptions:   
+1. the table name and field name (from logic schema) should be legal sql table and field name identifier, which make some char illegal, like '.'   
+2. does not support udf which returns a list. this is supported by CsvAggregateCmd, like splitTimeRange example.   
+3. beyond regular sql syntax, this is enhanced by idx expression, user can define the named index expression and later used in the sql, this command will expand it before executions, this simplifies the configuration and becomes mandatory when the schema is dynamic.(see the above example 1.1)   
