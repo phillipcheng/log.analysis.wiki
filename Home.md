@@ -3,5 +3,5 @@
 ## Command Library
 [DatasetSqlCmd](https://github.com/phillipcheng/log.analysis/wiki/DatasetSqlCmd)
 
-## Logic Schema
-[Logic Schema](https://github.com/phillipcheng/log.analysis/wiki/Logical-Schema)
+## Logical Schema
+[Logical Schema](https://github.com/phillipcheng/log.analysis/wiki/Logical-Schema)
