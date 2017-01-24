@@ -1,4 +1,4 @@
 #Welcome to the bdap wiki!
 
 ## Command Library
-DatasetSqlCmd
+[DatasetSqlCmd](https://github.com/phillipcheng/log.analysis/wiki/DatasetSqlCmd)
