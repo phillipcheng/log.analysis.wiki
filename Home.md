@@ -1,1 +1,4 @@
-Welcome to the bdap wiki!
+#Welcome to the bdap wiki!
+
+## Command Library
+DatasetSqlCmd
