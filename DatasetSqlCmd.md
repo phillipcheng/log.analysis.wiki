@@ -19,3 +19,8 @@ configurations are as following:
       and MyCore_.ManagedElement=MyCore1_.ManagedElement and MyCore_.Machine=MyCore1_.Machine     
       group by date_format(MyCore_.endTime\,'HH')\, date_format(MyCore_.endTime\,'yyyy-MM-dd')\, $c
     new.table=MyCoreMerge_
+
+this command evolves from the CsvAggregateCmd, this command provide full sql capacity with following exceptions:
+1. the table name and field name (from logic schema) should be legal sql table and field name identifier, which make some char illegal, like '.'
+2. does not support udf which returns a list. this is supported by CsvAggregateCmd, like splitTimeRange example.
+3. beyond regular sql syntax, this is enhanced by idx expression, user can define the named index expression and later used in the sql, this command will expand it before executions, this simplifies the configuration and becomes mandatory when the schema is dynamic.
