@@ -6,5 +6,8 @@ User can set the sftp host, user name, password and other configurations to get 
 
 ###  Input/Output
 ####  Input
-
+Source files from different hosts.
 ####  Output
+Files transfer to HDFS incoming folder path.
+
+###  Parameters Introduction
