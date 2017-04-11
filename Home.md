@@ -6,5 +6,6 @@
 [SftpCmd](https://github.com/phillipcheng/log.analysis/wiki/SftpCmd)   
 [UnpackCmd](https://github.com/phillipcheng/log.analysis/wiki/UnpackCmd)   
 [SendLogCmd](https://github.com/phillipcheng/log.analysis/wiki/SendLogCmd)   
+[CsvTransposeCmd](https://github.com/phillipcheng/log.analysis/wiki/CsvTransposeCmd)   
 ## Logical Schema
 [Logical Schema](https://github.com/phillipcheng/log.analysis/wiki/Logical-Schema)
