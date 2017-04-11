@@ -11,24 +11,42 @@ Source files from different hosts.
 Files transfer to HDFS incoming folder path.
 
 ###  Parameters Introduction
-incoming.folder                                  //Upload to HDFS path    
-sftp.host                                        //sftp host ip     
-sftp.port                                        //sftp host port  defaultValue="22"    
-sftp.user                                        //sftp user name    
-sftp.pass                                        //sftp password   
-sftp.folder                                      //sftp source data file directory   
-sftp.folder.recursive                            //Whether to recursively find sftp source data file directory, defaultValue=false 
-file.filter                                      //Set up file filtering rules  
-sftp.getRetryTimes                               //sftp retry time  defaultValue="3"    
-sftp.getRetryWait                                //sftp retry wait  defaultValue="10000"    
-sftp.connectRetryTimes                           //sftp connect retry time  defaultValue="3"  
-sftp.connectRetryWait                            //sftp connect retry wait  defaultValue="15000"  
-sftp.clean                                       //Whether to clean the source directory,if it is true,clean after sftp end   
-file.limit                                       //sftp file limit  defaultValue is 0
-delete.only                                      //delete source files without tranfer them     
-sftp.names.only                                  //when only return name, then the file can't be cleaned since someone is going to get this later and remove it by himself    
-output.key                                       //the group name/output key of the files. Set the sftp input key value to distinguish between different data sources  defaultValue="default"
-from.local                                       //copy to hdfs from local folder, for windows based testing, hard to setup sftp server   defaultValue="false"
+incoming.folder                               
+#Upload to HDFS path    
+sftp.host                                     
+#sftp host ip     
+sftp.port                                     
+#sftp host port  defaultValue="22"    
+sftp.user                                     
+#sftp user name    
+sftp.pass                                     
+#sftp password   
+sftp.folder                                   
+#sftp source data file directory   
+sftp.folder.recursive                         
+#Whether to recursively find sftp source data file directory, defaultValue=false 
+file.filter                                   
+#Set up file filtering rules  
+sftp.getRetryTimes                            
+#sftp retry time  defaultValue="3"    
+sftp.getRetryWait                             
+#sftp retry wait  defaultValue="10000"    
+sftp.connectRetryTimes                        
+#sftp connect retry time  defaultValue="3"  
+sftp.connectRetryWait                         
+#sftp connect retry wait  defaultValue="15000"  
+sftp.clean                                    
+#Whether to clean the source directory,if it is true,clean after sftp end   
+file.limit                                    
+#sftp file limit  defaultValue is 0
+delete.only                                   
+#delete source files without tranfer them     
+sftp.names.only                               
+#when only return name, then the file can't be cleaned since someone is going to get this later and remove it by himself    
+output.key                                    
+#the group name/output key of the files. Set the sftp input key value to distinguish between different data sources  defaultValue="default"
+from.local                                    
+#copy to hdfs from local folder, for windows based testing, hard to setup sftp server   defaultValue="false"
 
 ###  Sample
 incoming.folder='/pde/rawinput/' + WFID + '/'   
