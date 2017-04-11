@@ -4,7 +4,7 @@
 [DatasetSqlCmd](https://github.com/phillipcheng/log.analysis/wiki/DatasetSqlCmd)   
 [CsvTransformCmd](https://github.com/phillipcheng/log.analysis/wiki/CsvTransformCmd)     
 [SftpCmd](https://github.com/phillipcheng/log.analysis/wiki/SftpCmd)   
-
+[UnpackCmd](https://github.com/phillipcheng/log.analysis/wiki/UnpackCmd)   
 
 ## Logical Schema
 [Logical Schema](https://github.com/phillipcheng/log.analysis/wiki/Logical-Schema)
