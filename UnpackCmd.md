@@ -27,10 +27,10 @@ output.file.format=sequence
 <table border="1">
 <tr>
 <td>properties config</td>
-<td>input.file.filter='*.zip *.jar *.tar.gz'  
+<td>input.file.filter='*.zip *.jar *.tar.gz' </br> 
 output.file.filter='*.csv *.txt' </td>
-<td>input.file.filter='*.zip *.jar *.tar.gz'  
-output.file.filter='*.csv *.txt' 
+<td>input.file.filter='*.zip *.jar *.tar.gz' </br> 
+output.file.filter='*.csv *.txt' </br> 
 output.file.format=sequence  </td>
 </tr>
 <tr>
@@ -41,7 +41,7 @@ output.file.format=sequence  </td>
 <tr>
 <td>20160409_BB1.zip 
 
-Included files
+Included files:
 test.txt/1.csv/1.sh/1.dat</td>
 <td>test.txt
 1.csv</td>
