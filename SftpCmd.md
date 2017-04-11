@@ -11,7 +11,7 @@ Source files from different hosts.
 Files transfer to HDFS incoming folder path.
 
 ###  Parameters Introduction
-incoming.folder   
+incoming.folder   //Upload to HDFS path   
 sftp.host  
 sftp.port   defaultValue="22"   
 sftp.user  
