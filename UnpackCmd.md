@@ -22,3 +22,29 @@ output.file.format
 input.file.filter='*.zip *.jar *.tar.gz'  
 output.file.filter='*.csv *.txt'   
 output.file.format=sequence  
+
+### test
+<table border="1">
+<tr>
+<td>properties config</td>
+<td>input.file.filter='*.zip *.jar *.tar.gz'  
+output.file.filter='*.csv *.txt' </td>
+<td>input.file.filter='*.zip *.jar *.tar.gz'  
+output.file.filter='*.csv *.txt' 
+output.file.format=sequence  </td>
+</tr>
+<tr>
+<td>input file </td>
+<td>output file</td>
+<td>output file</td>
+</tr>
+<tr>
+<td>20160409_BB1.zip 
+
+Included files
+test.txt/1.csv/1.sh/1.dat</td>
+<td>test.txt
+1.csv</td>
+<td>20160409_BB1.seq</td>
+</tr>
+</table>
