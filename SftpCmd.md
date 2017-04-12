@@ -2,7 +2,7 @@
 ![](https://raw.githubusercontent.com/phillipcheng/log.analysis/master/bdap-engine/pic/Sftpcmd.png)
 
 ###  Purpose & Brief Description
-User can set the sftp host, user name, password and other configurations to get files from different hosts.
+User can set the sftp host, user name, password and other configurations to get files from different hosts.   
 Sftpcmd main features are as follows:
 1. Filter unwanted files according to the configured filter rules.
 2. According to the configuration of the "output.key", you can distinguish between different types of documents.
