@@ -2,13 +2,20 @@
 ![Csv Transpose Cmd](https://raw.githubusercontent.com/phillipcheng/log.analysis/master/bdap-engine/pic/csvaggregate.png)
 
 ###  Purpose & Brief Description
-
+According to the cmd configuration, divided into three cases to deal with data:
+1.if use aggr op like count, sum, avg, max, min, at least it will generate one row.
+2.if the aggr op as above is not used, and there is no records also, it will generte zero row.
+3.if the aggr op is used, and "keep" aggr op also used, it will generate same number of rows as input csvRecords with each same fill same same aggred value.
 
 ###  Input/Output
 
 ####  Input
 
+Various data files that need to be processed.  
+
 ####  Output
+
+AggregateCmd processed files
 
 ###  Parameters Introduction
 #input.endwithcomma
