@@ -7,8 +7,10 @@ User can set the sftp host, user name, password and other configurations to get 
 ###  Input/Output
 ####  Input
 Source files from different hosts.
+#####  Sample
 ####  Output
 Files transfer to HDFS incoming folder path.
+#####  Sample
 
 ###  Parameters Introduction
 1. incoming.folder      
