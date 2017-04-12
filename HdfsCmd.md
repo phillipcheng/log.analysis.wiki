@@ -12,7 +12,7 @@ null
 
 ###  Parameters Introduction  
 
-##  Parameters for sg-process
+####  Parameters for sg-process
 rm.folders  
 #Delete one or more hdfs directories, separated by ","    
 mkdir.folders     
@@ -21,7 +21,7 @@ mv.from
 mv.to  
 #Move the hdfs file from its original location to the specified location   
 
-##  Parameters for mr/spark
+####  Parameters for mr/spark
 hdfs.op  
 #Hdfs operation type  
 rm.parent  
