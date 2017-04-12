@@ -58,7 +58,7 @@ sftpout(path)  /pde/stat/rawinput/'WFID'/file1,file2
 18. from.local                                        
    #copy to hdfs from local folder, for windows based testing, hard to setup sftp server, defaultValue="false".   
 
-###  Sample
+###  Sample 1   
 incoming.folder='/pde/rawinput/' + WFID + '/'   
 sftp.host=192.85.247.104  
 sftp.user=dbadmin  
@@ -69,4 +69,8 @@ sftp.getRetryTimes=2
 sftp.connectRetryTimes=2  
 sftp.getRetryWait=1000  
 sftp.connectRetryWait=1000  
-sftp.names.only=true  
+
+The function of this configuration is from the remote host four different files inside the directory(/data/pde/raw/aj2/,/data/pde/raw/bbg/,/data/pde/raw/ch2/,/data/pde/raw/slk/) to take the data file to the server HDFS path ('/pde/rawinput/' + WFID + '/')      
+
+###  Sample 2  
+
