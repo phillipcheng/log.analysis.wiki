@@ -10,12 +10,12 @@ Sftpcmd main features are as follows:
 
 ###  Input/Output
 ####  Input
-Source files from different hosts.
+Source files from different hosts.    
 For example:    
 sftp.host=192.168.0.1, sftp.user=abc, sftp.pass=123, sftp.folder=/data/stat/pde/  (inputdir)     file1 
 sftp.host=192.168.0.2, sftp.user=abc, sftp.pass=123, sftp.folder=/data/stat/pde/  (inputdir)     file2
 ####  Output
-Files transfer to HDFS incoming folder path.
+Files transfer to HDFS incoming folder path.   
 For example:    
 HDFS:/pde/stat/rawinput/(incoming.folder='/pde/stat/rawinput/' + WFID + '/')    file1,file2    
 sftpout(path)  /pde/stat/rawinput/'WFID'/file1,file2    
