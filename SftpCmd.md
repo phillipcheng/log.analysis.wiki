@@ -3,6 +3,10 @@
 
 ###  Purpose & Brief Description
 User can set the sftp host, user name, password and other configurations to get files from different hosts.
+Sftpcmd main features are as follows:
+1. Filter unwanted files according to the configured filter rules.
+2. According to the configuration of the "output.key", you can distinguish between different types of documents.
+3. According to the configuration of "sftp.clean", whether the need for clean files.
 
 ###  Input/Output
 ####  Input
@@ -26,29 +30,29 @@ Files transfer to HDFS incoming folder path.
 6. sftp.folder   
    #sftp source data file directory  
 7. sftp.folder.recursive    
-   #Whether to recursively find sftp source data file directory, defaultValue=false   
+   #Whether to recursively find sftp source data file directory, defaultValue=false.   
 8. file.filter      
-   #Set up file filtering rules   
+   #Set up file filtering rules.   
 9. sftp.getRetryTimes                                
-   #sftp retry time  defaultValue="3"        
+   #sftp retry time  defaultValue="3".        
 10. sftp.getRetryWait                                 
-   #sftp retry wait  defaultValue="10000"        
+   #sftp retry wait  defaultValue="10000".        
 11. sftp.connectRetryTimes                            
-   #sftp connect retry time  defaultValue="3"      
+   #sftp connect retry time  defaultValue="3".      
 12. sftp.connectRetryWait                             
-   #sftp connect retry wait  defaultValue="15000"      
+   #sftp connect retry wait  defaultValue="15000".      
 13. sftp.clean                                        
-   #Whether to clean the source directory,if it is true,clean after sftp end       
+   #Whether to clean the source directory,if it is true,clean after sftp end.       
 14. file.limit                                        
-   #sftp file limit  defaultValue is 0          
+   #sftp file limit  defaultValue is 0.          
 15. delete.only                                       
-   #delete source files without tranfer them         
+   #delete source files without tranfer them.         
 16. sftp.names.only                                   
-   #when only return name, then the file can't be cleaned since someone is going to get this later and remove it by himself        
+   #when only return name, then the file can't be cleaned since someone is going to get this later and remove it by himself.        
 17. output.key                                        
-   #the group name/output key of the files. Set the sftp input key value to distinguish between different data sources  defaultValue="default"    
+   #the group name/output key of the files. Set the sftp input key value to distinguish between different data sources,  defaultValue="default".    
 18. from.local                                        
-   #copy to hdfs from local folder, for windows based testing, hard to setup sftp server   defaultValue="false"   
+   #copy to hdfs from local folder, for windows based testing, hard to setup sftp server, defaultValue="false".   
 
 ###  Sample
 incoming.folder='/pde/rawinput/' + WFID + '/'   
