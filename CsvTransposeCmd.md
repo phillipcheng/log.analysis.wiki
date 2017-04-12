@@ -17,26 +17,26 @@ CsvTransposeCmd processed files.
 
 
 ###  Parameters Introduction
-#originTableName
+#originTableName    
 Store the origin configured table name or splited table name.  
-#fieldName
+#fieldName   
 the table.field's name in logic schema.   
-#group.fields
+#group.fields    
 Group of columns output.       
-#column.name.fields
-#column.value.fields
+#column.name.fields    
+#column.value.fields   
 column.name.fields  & column.name.fields appear in pair to indicate which column's value need to transfer to column name and which column's value need to be filled into the new column.     
-#table.name
+#table.name    
 Used only when split.table.fields is not used, to specify the output result table schema.  
-#split.table.fields 
+#split.table.fields    
 Use specified fields as table name, it must be subset of group.fields.  
-#table.name.mapping.exp 
+#table.name.mapping.exp    
 according to it, mapping schema table name, to table.name.  
-#field.name.mapping.exp 
+#field.name.mapping.exp   
 according to it, mapping schema field name, to column.name.  
-#table.field.transpose.start.index 
+#table.field.transpose.start.index    
 To indicate since where position of the table to start the transpose work. E.g.   
-#output.filename.exp  
+#output.filename.exp     
 used to output the result into different files, if not configuration, all expose into single file.  
 
 ###  Sample
