@@ -15,7 +15,7 @@ Various data files that need to be processed.
 
 ####  Output
 
-AggregateCmd processed files
+CsvAggregateCmd  processed files.
 
 ###  Parameters Introduction
 #input.endwithcomma
