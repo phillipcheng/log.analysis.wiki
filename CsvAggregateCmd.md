@@ -11,7 +11,8 @@
 ####  Output
 
 ###  Parameters Introduction
-
+#input.endwithcomma
+defaultvalue=false  If the end of the data is "," as the end, you need to set it to true
 #aggr.op    
 Set the fields that require aggregate operations   
 #aggr.groupkey    
@@ -26,6 +27,7 @@ the old table name before aggregate
 the new table name after aggregate  
 #join.type  
 Set the join type  
+#groupkey.output.flag
 
 
 ###  Sample
