@@ -12,16 +12,16 @@ Files transfer to HDFS incoming folder path.
 
 ###  Parameters Introduction
 1. incoming.folder                                   
-      #Upload to HDFS path        
+      Upload to HDFS path        
 2. sftp.host                                         
-      #sftp host ip         
-3.sftp.port                                         
-      #sftp host port  defaultValue="22"        
+      sftp host ip         
+3.sftp.port                                          
+      sftp host port  defaultValue="22"        
 4.sftp.user                                         
-      #sftp user name        
-sftp.pass                                         
-#sftp password       
-sftp.folder                                       
+      sftp user name        
+5.sftp.pass                                         
+      sftp password       
+6.sftp.folder                                       
 #sftp source data file directory       
 sftp.folder.recursive                             
 #Whether to recursively find sftp source data file directory, defaultValue=false     
