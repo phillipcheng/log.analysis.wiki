@@ -79,3 +79,4 @@ sftp.host=192.85.247.104, sftp.user=dbadmin, sftp.pass=password,incoming.folder=
 sftp.host=192.85.247.104, sftp.user=dbadmin, sftp.pass=password,incoming.folder='/spc/metrics/processrawinput/' + WFID + '/',sftp.folder=/data/spc/metricsfile/process_metrics/, output.key=process   
 sftp.host=192.85.247.104, sftp.user=dbadmin, sftp.pass=password,incoming.folder='/spc/metrics/networkrawinput/' + WFID + '/',sftp.folder=/data/spc/metricsfile/network_metrics/, output.key=network   
 
+The function of this configuration is according to the configuration of the output.key, 5 different file classification storage.   
