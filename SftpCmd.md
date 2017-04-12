@@ -14,7 +14,7 @@ Files transfer to HDFS incoming folder path.
 1. incoming.folder      
       Upload to HDFS path  
 2. sftp.host    
-      sftp host ip   
+      sftp host ip    
 3.sftp.port   
       sftp host port  defaultValue="22"  
 4.sftp.user   
