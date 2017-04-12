@@ -35,7 +35,7 @@ the new table name after aggregate.
 #join.type  
 Set the join type.  
 #groupkey.output.flag
-set the “group by” key output flag.
+set the “group by” key output flag.  
 
 
 ###  Sample
