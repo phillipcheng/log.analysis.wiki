@@ -3,14 +3,18 @@
 
 ###  Purpose & Brief Description
 
+According to the configuration of csvtransposecmd, the input data file transpose column processing.
 
 ###  Input/Output
 
 ####  Input
 
-Various data files that need to be processed.
+Requires transpose column to process the data file.
 
 ####  Output
+
+CsvTransposeCmd processed files.
+
 
 ###  Parameters Introduction
 #originTableName
