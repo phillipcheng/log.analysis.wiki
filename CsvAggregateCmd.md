@@ -46,7 +46,7 @@ Set the join type.
 set the “group by” key output flag.  
 
 
-###  Sample
+###  Sample1
 vars=ftmap     
 ftmap = var groupFunClass = Java.type('etl.util.GroupFun'); groupFunClass.getMap('smsc_file_table_mapping.properties'\,'filename'\,'tablename')     
 old.table=MMDS_SMS_Gen_Op;MMDS_Msg_Delvrd_Hist;MMDS_IS41_Stats;MMDS_GSM_IMS_Stats;MMDS_Data_Stats;MMDS_MSGQ_Ins_and_Read;MMDS_MSGQ_Update_Del;MMDS_SMS_Prepaid_Status;MMDS_Prepaid_Failures;MMDS_PPD_Diam_Failures;MMDS_MME_Stats;SDRS_MO_Status_DPP;SDRS_GSM_Received;SDRS_Validate_Msg_Status;SDRS_Filter_List_Status;SDRS_SMS_Prepaid_Status;SDRS_Prepaid_Failures;SDRS_PPD_Diam_Failures;SDRS_SMS_Gen_Op;SDRS_IMS_MO;SDRS_Msg_Delvrd_Hist;SDRS_Msg_Not_Delvrd_Hist;SDRS_External_Database;SDRS_SDRS_Misc;SDRS_MME_Received;PORT_T_Comm_Status;PORT_Octel_Comm_Status;PORT_SMPP_Msg_Status;PORT_SMPPQ_Stats;STAR_SMPP_Msg_Status;MCNT_MCNT_Stats;MCNT_DupDB_Stats;MCNT_FinalDispDB_Stats     
@@ -61,3 +61,23 @@ schema.file = /mtccore-VVERSIONN/smsc/lib/smsc.schema
 db.prefix=SMSC     
 create.sql='/mtccore/schemahistory/smsc.createtables.' + WFID     
 file.table.map= filename.substring(0\,filename.indexOf('-r-'))   
+
+The function of this configuration is sum data from the sixth field to the last field,group by 0,field,and merge multiple tables of data into a table.
+
+###  Sample2
+PoolType_vlr_.aggr.op=sum|9-
+PoolType_vlr_.aggr.groupkey=0-3
+MME_PoolType_wss7_.aggr.op=sum|10-
+MME_PoolType_wss7_.aggr.groupkey=0-3
+MME_PoolType_vlr_.aggr.op=sum|10-
+MME_PoolType_vlr_.aggr.groupkey=0-3
+PoolType_vlr_TechnologyType_.aggr.op=sum|10-
+PoolType_vlr_TechnologyType_.aggr.groupkey=0-3
+schema.file = /mtccore-VVERSIONN/sgsiwf/lib/sgsiwf.schema
+old.table=PoolType_vlr_,MME_PoolType_wss7_,MME_PoolType_vlr_,PoolType_vlr_TechnologyType_
+new.table=PoolType_vlr_aggr,MME_PoolType_wss7_aggr,MME_PoolType_vlr_aggr,PoolType_vlr_TechnologyType_aggr
+db.prefix=sgsiwf
+create.sql='/mtccore/schemahistory/sgsiwf.createtables.aggr.sql_'+WFID
+file.table.map=filename.substring(0\,filename.indexOf('-r-00000'))
+
+The function of this configuration is four tables according to four different configurations to sum data,and generate four different files.
