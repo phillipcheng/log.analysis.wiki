@@ -12,9 +12,13 @@ it depends on shell script.
 
 # Parameters Introduction
 1. key
+
     the special key name for mapreduce mode, each key is a line of input
+
 2. command
+
     invoke the command to process logic.
+
 
 # Sample 1 
     srcfolder:/tmp/original
