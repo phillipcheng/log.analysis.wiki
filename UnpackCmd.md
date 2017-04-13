@@ -13,11 +13,11 @@ Zip, jar, gz and other compressed files.
 Compress all the files in the file, if the seq conf set, then output seq file.
 
 ###  Parameters Introduction  
-1.input.file.filter  
+1. input.file.filter  
 #input the file filter configuration  
-2.output.file.filter    
+2. output.file.filter    
 #output the file filter configuration  
-3.output.file.format  
+3. output.file.format  
 #Output file seq format output  
 
 ###  Sample
