@@ -2,8 +2,8 @@
 ![](https://raw.githubusercontent.com/phillipcheng/log.analysis/master/bdap-engine/pic/unpackcmd.png)
 
 ###  Purpose & Brief Description
-User can uses UnpackCmd to decompress the package. 
-Provide input and output files.
+User can uses UnpackCmd to decompress the package.   
+Provide input and output files.  
 Supports sequence file format output. 
 
 ###  Input/Output
