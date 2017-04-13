@@ -18,23 +18,23 @@ Various data files that need to be processed.
 CsvAggregateCmd  processed files.
 
 ###  Parameters Introduction
-#input.endwithcomma   
+1. input.endwithcomma   
 defaultvalue=false  If the end of the data is "," as the end, you need to set it to true.      
-#aggr.op      
+2. aggr.op      
 Set the fields that require aggregate operations.      
-#aggr.groupkey       
+3. aggr.groupkey       
 Set the “group by” key field.     
-#aggr.groupkey.exp       
+4. aggr.groupkey.exp       
 Set the “group by” key expression.     
-#aggr.groupkey.exp.type        
+5. aggr.groupkey.exp.type        
 Set the “group by” key expression type.    
-#old.table      
+6. old.table      
 the old table name before aggregate.    
-#new.table     
+7. new.table     
 the new table name after aggregate.    
-#join.type      
+8. join.type      
 Set the join type.  
-#groupkey.output.flag    
+9. groupkey.output.flag    
 set the “group by” key output flag.  
 
 
