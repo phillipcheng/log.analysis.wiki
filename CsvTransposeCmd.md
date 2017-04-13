@@ -3,7 +3,9 @@
 
 ###  Purpose & Brief Description
 
-According to the configuration of csvtransposecmd, the input data file transpose column processing.
+According to the configuration of csvtransposecmd, the input data file transpose column processing.  
+CsvTransposeCmd main features are as follows:    
+1.Set the parameters column.name.fields  & column.name.fields, appear in pair to indicate which column's value need to transfer to column name and which column's value need to be filled into the new column.    
 
 ###  Input/Output
 
@@ -12,17 +14,16 @@ According to the configuration of csvtransposecmd, the input data file transpose
 Requires transpose column to process the data file.   
 For example:   
 filename is f1,data are as follows:   
-lcp-1,0,5,5,0   
-lcp-1,0,5,5,0  
-lcp-2,0,5,5,0    
-The configuration is aggr.op "sum|1-",groupby.key "0", old.table "f1", new.table "f1_aggr"       
+lcp-1,1,A  
+lcp-1,2,B   
+lcp-1,3,C     
+The configuration is column.name.fields "2",column.value.fields "1",group.fields "0".           
 ####  Output
-
 CsvTransposeCmd processed files.    
 For example:   
-output filename f1_aggr:   
-lcp-1,0,10,10,0   
-lcp-2,0,5,5,0    
+output filename f1_transpose:   
+lcp-1,1,2,3        
+The fields of the file: server, A ,B ,C     
 
 ###  Parameters Introduction
 1. originTableName    
