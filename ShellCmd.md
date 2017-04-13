@@ -1,0 +1,25 @@
+# ShellCmd
+![Shell Cmd](https://raw.githubusercontent.com/phillipcheng/log.analysis/master/bdap-engine/pic/shellcmd.png)
+
+# Purpose & Brief Description
+the ShellCmd can invoke shell script, it support window/MC/linux OS. 
+
+# Input/Output
+## Input
+none input data, it depends on shell script to process data.
+## Output
+it depends on shell script. 
+
+# Parameters Introduction
+1. key
+the special key name for mapreduce mode, each key is a line of input
+2. command
+invoke the command to process logic.
+
+# Sample 1 
+`srcfolder:/tmp/original
+destfolder:/tmp/backupfolder
+command=bash /tmp/copyfile.sh $srcfolder $destfolder $key`
+
+invoke the shell commnad via MapReduce.
+This cmd will replace the attributes and execute the cmd.
