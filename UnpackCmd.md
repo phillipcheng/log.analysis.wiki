@@ -2,7 +2,9 @@
 ![](https://raw.githubusercontent.com/phillipcheng/log.analysis/master/bdap-engine/pic/unpackcmd.png)
 
 ###  Purpose & Brief Description
-User can uses UnpackCmd to decompress the package.
+User can uses UnpackCmd to decompress the package. 
+Provide input and output files.
+Supports sequence file format output. 
 
 ###  Input/Output
 ####  Input
@@ -11,11 +13,11 @@ Zip, jar, gz and other compressed files.
 Compress all the files in the file, if the seq conf set, then output seq file.
 
 ###  Parameters Introduction  
-input.file.filter  
+1. input.file.filter  
 #input the file filter configuration  
-output.file.filter    
+2. output.file.filter    
 #output the file filter configuration  
-output.file.format  
+3. output.file.format  
 #Output file seq format output  
 
 ###  Sample
