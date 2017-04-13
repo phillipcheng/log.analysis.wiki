@@ -1,5 +1,5 @@
-## CSV Transpose Cmd
-![Csv Transpose Cmd](https://raw.githubusercontent.com/phillipcheng/log.analysis/master/bdap-engine/pic/csvaggregate.png)
+## CSV Aggregate Cmd
+![Csv Aggregate Cmd](https://raw.githubusercontent.com/phillipcheng/log.analysis/master/bdap-engine/pic/csvaggregate.png)
 
 ###  Purpose & Brief Description
 According to the cmd configuration, divided into three cases to deal with data:     
@@ -11,7 +11,8 @@ According to the cmd configuration, divided into three cases to deal with data:
 
 ####  Input
 
-Various data files that need to be processed.  
+Various data files that need to be processed.   
+For example:
 
 ####  Output
 
