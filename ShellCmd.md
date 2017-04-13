@@ -17,9 +17,9 @@ the special key name for mapreduce mode, each key is a line of input
 invoke the command to process logic.
 
 # Sample 1 
-`srcfolder:/tmp/original
-destfolder:/tmp/backupfolder
-command=bash /tmp/copyfile.sh $srcfolder $destfolder $key`
+    srcfolder:/tmp/original
+    destfolder:/tmp/backupfolder
+    command=bash /tmp/copyfile.sh $srcfolder $destfolder $key
 
-invoke the shell commnad via MapReduce.
-This cmd will replace the attributes and execute the cmd.
+  invoke the shell commnad via MapReduce.
+  This cmd will replace the attributes and execute the cmd.
