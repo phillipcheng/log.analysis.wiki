@@ -73,10 +73,10 @@ sftp.connectRetryWait=1000
 The function of this configuration is from the remote host four different files inside the directory(/data/pde/raw/aj2/,/data/pde/raw/bbg/,/data/pde/raw/ch2/,/data/pde/raw/slk/) to take the data file to the server HDFS path ('/pde/rawinput/' + WFID + '/')      
 
 ###  Sample 2  
-sftp.host=192.85.247.104, sftp.user=dbadmin, sftp.pass=password,incoming.folder='/spc/metrics/cpurawinput/' + WFID + '/',sftp.folder=/data/spc/metricsfile/cpu_metrics/, output.key=cpu    
-sftp.host=192.85.247.104, sftp.user=dbadmin, sftp.pass=password,incoming.folder='/spc/metrics/diskrawinput/' + WFID + '/',sftp.folder=/data/spc/metricsfile/disk_device_metrics/, output.key=disk   
-sftp.host=192.85.247.104, sftp.user=dbadmin, sftp.pass=password,incoming.folder='/spc/metrics/memoryrawinput/' + WFID + '/',sftp.folder=/data/spc/metricsfile/memory_metrics/, output.key=memory   
-sftp.host=192.85.247.104, sftp.user=dbadmin, sftp.pass=password,incoming.folder='/spc/metrics/processrawinput/' + WFID + '/',sftp.folder=/data/spc/metricsfile/process_metrics/, output.key=process   
-sftp.host=192.85.247.104, sftp.user=dbadmin, sftp.pass=password,incoming.folder='/spc/metrics/networkrawinput/' + WFID + '/',sftp.folder=/data/spc/metricsfile/network_metrics/, output.key=network   
+sftp.host=192.168.0.1, sftp.user=abc, sftp.pass=123,incoming.folder='/spc/metrics/cpurawinput/' + WFID + '/',sftp.folder=/data/spc/metricsfile/cpu_metrics/, output.key=cpu    
+sftp.host=192.168.0.1, sftp.user=abc, sftp.pass=123,incoming.folder='/spc/metrics/diskrawinput/' + WFID + '/',sftp.folder=/data/spc/metricsfile/disk_device_metrics/, output.key=disk   
+sftp.host=192.168.0.1, sftp.user=abc, sftp.pass=123,incoming.folder='/spc/metrics/memoryrawinput/' + WFID + '/',sftp.folder=/data/spc/metricsfile/memory_metrics/, output.key=memory   
+sftp.host=192.168.0.1, sftp.user=abc, sftp.pass=123,incoming.folder='/spc/metrics/processrawinput/' + WFID + '/',sftp.folder=/data/spc/metricsfile/process_metrics/, output.key=process   
+sftp.host=192.168.0.1, sftp.user=abc, sftp.pass=123,incoming.folder='/spc/metrics/networkrawinput/' + WFID + '/',sftp.folder=/data/spc/metricsfile/network_metrics/, output.key=network   
 
 The function of this configuration is according to the configuration of the output.key, 5 different file classification storage.   
