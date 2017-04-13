@@ -11,12 +11,19 @@ According to the cmd configuration, divided into three cases to deal with data:
 
 ####  Input
 
-Various data files that need to be processed.   
-For example:
-
+Various data files that need to be processed.    
+For example:   
+filename is f1,data are as follows:    
+lcp-1,0,5,5,0   
+lcp-1,0,5,5,0  
+lcp-2,0,5,5,0   
+The configuration is aggr.op "sum|1-",groupby.key "0", old.table "f1", new.table "f1_aggr"   
 ####  Output
-
-CsvAggregateCmd  processed files.
+CsvAggregateCmd  processed files.  
+For example:  
+output filename  f1_aggr:    
+lcp-1,0,10,10,0    
+lcp-2,0,5,5,0  
 
 ###  Parameters Introduction
 1. input.endwithcomma   
