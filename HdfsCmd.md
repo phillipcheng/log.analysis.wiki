@@ -3,7 +3,8 @@
 
 ###  Purpose & Brief Description  
 User can uses hdfscmd to operate the hdfs directory.  
-
+The current version of the project supports delete, move, Chmod function.  
+Special attention: when you use mv.to.exp , FROM_PATH is as a source file directory parameters have been into the program, and you can refer to #simple.
 ###  Input/Output  
 ####  Input  
 null  
@@ -13,24 +14,24 @@ null
 ###  Parameters Introduction  
 
 ####  Parameters for sg-process
-rm.folders  
+1. rm.folders  
 #Delete one or more hdfs directories, separated by ","    
-mkdir.folders     
+2. mkdir.folders     
 #Create one or more hdfs directories, separated by ","    
-mv.from  
-mv.to  
+3. mv.from  
+4. mv.to  
 #Move the hdfs file from its original location to the specified location   
 
 ####  Parameters for mr/spark
-hdfs.op  
+1. hdfs.op  
 #Hdfs operation type  
-rm.parent  
+2. rm.parent  
 #Whether to delete the parent directory   
-chmod.permissions  
+3. chmod.permissions  
 #chmod operation  
-mv.to.exp  
+4. mv.to.exp  
 #Move the hdfs file expression  
-clean.mv.to.folder  
+5. clean.mv.to.folder  
 #Whether to delete the moved file  
 
 ###  Sample
