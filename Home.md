@@ -1,10 +1,10 @@
 #Welcome to the bdap wiki!
 
 ## Command Library
-[DatasetSqlCmd](https://github.com/phillipcheng/log.analysis/wiki/DatasetSqlCmd)   
+[CsvAggregateCmd](https://github.com/phillipcheng/log.analysis/wiki/CsvAggregateCmd)  
 [CsvTransformCmd](https://github.com/phillipcheng/log.analysis/wiki/CsvTransformCmd) 
 [CsvTransposeCmd](https://github.com/phillipcheng/log.analysis/wiki/CsvTransposeCmd)   
-[CsvAggregateCmd](https://github.com/phillipcheng/log.analysis/wiki/CsvAggregateCmd)    
+[DatasetSqlCmd](https://github.com/phillipcheng/log.analysis/wiki/DatasetSqlCmd)     
 [HdfsCmd](https://github.com/phillipcheng/log.analysis/wiki/HdfsCmd)   
 [SftpCmd](https://github.com/phillipcheng/log.analysis/wiki/SftpCmd)   
 [SendLogCmd](https://github.com/phillipcheng/log.analysis/wiki/SendLogCmd)   
