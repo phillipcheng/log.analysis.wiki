@@ -31,7 +31,7 @@ Store the origin configured table name or splited table name.
 the table.field's name in logic schema.   
 3. group.fields    
 Group of columns output.       
-4. column.name.fields && column.value.fields   
+4. column.name.fields & column.value.fields   
 column.name.fields  & column.name.fields appear in pair to indicate which column's value need to transfer to column name and which column's value need to be filled into the new column.     
 5. table.name    
 Used only when split.table.fields is not used, to specify the output result table schema.  
