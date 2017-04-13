@@ -60,3 +60,10 @@ field.name.mapping.exp=fieldName.split("_")[1]
 table.field.transpose.start.index=3     
 output.filename.exp=originTableName+"_"+filename.substring(filename.lastIndexOf("_")+1\)     
 output.type=multiple  
+
+The function of this configuration is   
+group.fields=0-2;4       columns 1-3 and 5 as group fields,    
+column.name.fields=3     column 4 as transfer column name      
+column.value.fields=5    column 6 as transfer column value      
+The data is transposed according to the above configuration.                    
+
