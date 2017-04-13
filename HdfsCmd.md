@@ -18,8 +18,7 @@ null
 #Delete one or more hdfs directories, separated by ","    
 2. mkdir.folders     
 #Create one or more hdfs directories, separated by ","    
-3. mv.from  
-4. mv.to  
+3. mv.from / mv.to  
 #Move the hdfs file from its original location to the specified location   
 
 ####  Parameters for mr/spark
