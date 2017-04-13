@@ -64,20 +64,20 @@ file.table.map= filename.substring(0\,filename.indexOf('-r-'))
 
 The function of this configuration is sum data from the sixth field to the last field,group by 0,field,and merge multiple tables of data into a table.
 
-###  Sample2
-PoolType_vlr_.aggr.op=sum|9-
-PoolType_vlr_.aggr.groupkey=0-3
-MME_PoolType_wss7_.aggr.op=sum|10-
-MME_PoolType_wss7_.aggr.groupkey=0-3
-MME_PoolType_vlr_.aggr.op=sum|10-
-MME_PoolType_vlr_.aggr.groupkey=0-3
-PoolType_vlr_TechnologyType_.aggr.op=sum|10-
-PoolType_vlr_TechnologyType_.aggr.groupkey=0-3
-schema.file = /mtccore-VVERSIONN/sgsiwf/lib/sgsiwf.schema
-old.table=PoolType_vlr_,MME_PoolType_wss7_,MME_PoolType_vlr_,PoolType_vlr_TechnologyType_
-new.table=PoolType_vlr_aggr,MME_PoolType_wss7_aggr,MME_PoolType_vlr_aggr,PoolType_vlr_TechnologyType_aggr
-db.prefix=sgsiwf
-create.sql='/mtccore/schemahistory/sgsiwf.createtables.aggr.sql_'+WFID
-file.table.map=filename.substring(0\,filename.indexOf('-r-00000'))
-
+###  Sample2   
+PoolType_vlr_.aggr.op=sum|9-   
+PoolType_vlr_.aggr.groupkey=0-3   
+MME_PoolType_wss7_.aggr.op=sum|10-   
+MME_PoolType_wss7_.aggr.groupkey=0-3  
+MME_PoolType_vlr_.aggr.op=sum|10-   
+MME_PoolType_vlr_.aggr.groupkey=0-3   
+PoolType_vlr_TechnologyType_.aggr.op=sum|10-   
+PoolType_vlr_TechnologyType_.aggr.groupkey=0-3   
+schema.file = /mtccore-VVERSIONN/sgsiwf/lib/sgsiwf.schema  
+old.table=PoolType_vlr_,MME_PoolType_wss7_,MME_PoolType_vlr_,PoolType_vlr_TechnologyType_   
+new.table=PoolType_vlr_aggr,MME_PoolType_wss7_aggr,MME_PoolType_vlr_aggr,PoolType_vlr_TechnologyType_aggr   
+db.prefix=sgsiwf   
+create.sql='/mtccore/schemahistory/sgsiwf.createtables.aggr.sql_'+WFID   
+file.table.map=filename.substring(0\,filename.indexOf('-r-00000'))   
+  
 The function of this configuration is four tables according to four different configurations to sum data,and generate four different files.
