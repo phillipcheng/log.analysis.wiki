@@ -46,6 +46,14 @@ Some input csv files, each line comes with an ending comma, we need to tell Comm
 ```
 input.endwithcomma=true
 ```
+### Row Ends with comma exp
+input.endwithcomma  Expression  
+
+    Example 1:
+```
+input.endwithcomma.exp=if(filename.contains("_H_")) {false} else {true}
+```
+the system varaible "filename" (input file name) is passed
 ### Row Validation
 Some input csv files has corrupted lines not intended to be sent to output.
 We enable user to specify the row validation expression to validate each line
@@ -55,3 +63,11 @@ We enable user to specify the row validation expression to validate each line
 row.validation=fields.length>10
 ```
     For this Cmd, the system varaible "fields" (an array of fields for each line) is passed.
+
+### output file type
+Output file type is CSV 
+
+    Example 1:
+```
+output.escape.csv=true
+```
