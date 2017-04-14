@@ -5,8 +5,8 @@ This command converts the file in the key-value format to the CSV file. It can c
 
 ###  Input/Output
 ####  Input
-the source file in the key-value format. <br>   
-For example: <br>   
+the source file in the key-value format. 
+For example:    
 key1=test1,key2=2<br>
 key1=test2,key2=3
 ####  Output
@@ -42,7 +42,7 @@ table.common.setWhenExist=TABLE_NAME:Table:record.Table
 table.common.setWhenExist=OPERATION:Operation:record.Operation
 SPC_TOKENS_LOG.setWhenExist=SPC_FULLAUTHTIMESTAMP:SPC_FULLAUTHTIMESTAMP:groupfun.convertTimeStampToString(record.SPC_FULLAUTHTIMESTAMP\,'YYYY-MM-dd HH:mm:ss'\,'GMT')
 
-The function of this configuration is generation a csv file. The file's schema is SPC_TOKENS_LOG and some fields format are as below:
+The function of this configuration is generation a csv file. The file's schema is SPC_TOKENS_LOG and some fields format are as below:<br>
 EVENT_TIMESTAMP           		'YYYY-MM-dd HH:mm:ss'<br>
 EVENT_DATE       			'YYYY-MM-dd' <br>
 EVENT_TIME       			'HH:mm:ss'<br>
