@@ -8,7 +8,11 @@ Rename file name
 
 **Input**
 
+.csv Files list
+
 **Output**
+
+null
 
 ### Parameters Introduction
 1. incomingFolder : upload folder
