@@ -18,7 +18,7 @@ Rename file name
 
 
 ### Sample
-incomingFolder = /test/filenameupdate/input/
-file.name = filename.substring(0,10)+...
-headlines = 5
-taillines = 5
+1. incomingFolder = /test/filenameupdate/input/
+2. file.name = filename.substring(0,10)+...
+3. headlines = 5
+4. taillines = 5
