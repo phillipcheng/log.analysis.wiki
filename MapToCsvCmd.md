@@ -1,4 +1,5 @@
-## MapToCsvCmd
+## Map To Csv Cmd
+![Map To Csv Cmd](https://raw.githubusercontent.com/phillipcheng/log.analysis/master/bdap-engine/pic/maptofile.png)
 
 ###  Purpose & Brief Description
 This command converts the file in the key-value format to the CSV file. It can change the table schema by adding or deleting fields,It can also change the value format.
