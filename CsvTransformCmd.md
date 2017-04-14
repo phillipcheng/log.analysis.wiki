@@ -64,7 +64,7 @@ row.validation=fields.length>10
 ```
     For this Cmd, the system varaible "fields" (an array of fields for each line) is passed.
 
-### output file type
+### Output file type
 Output file type is CSV 
 
     Example 1:
