@@ -8,7 +8,7 @@ split the .cvs file
 
 **Input**
 
-.csv File list
+.csv Files list
 
 **Output**
 
