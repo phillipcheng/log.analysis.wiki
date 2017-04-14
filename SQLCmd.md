@@ -7,6 +7,7 @@ Execute SQL script
 
 **Input**
 
+null
 
 **Output**
 
