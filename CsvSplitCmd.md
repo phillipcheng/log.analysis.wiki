@@ -8,7 +8,11 @@ split the .cvs file
 
 **Input**
 
+.csv File list
+
 **Output**
+
+Reduce result
 
 ### Parameters Introduction
 1. split.keys : the split keys
