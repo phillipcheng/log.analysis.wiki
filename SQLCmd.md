@@ -10,6 +10,7 @@ Execute SQL script
 
 **Output**
 
+null
 
 ### Parameters Introduction
 1. driver : JDBC driver
