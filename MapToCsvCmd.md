@@ -5,13 +5,13 @@ This command converts the file in the key-value format to the CSV file. It can c
 
 ###  Input/Output
 ####  Input
-the source file in the key-value format.    
-For example:    
+the source file in the key-value format. <br>   
+For example: <br>   
 key1=test1,key2=2<br>
 key1=test2,key2=3
 ####  Output
-the destination csv file.
-For example:
+the destination csv file.<br>
+For example:<br>
 test1,2<br>
 test2,3   
 
