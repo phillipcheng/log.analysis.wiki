@@ -18,8 +18,6 @@ Rename file name
 
 
 ### Sample
-file.name = filename.substring(0\, filename.length()-32)+"_"+headlines[0].substring(headlines[0].indexOf("START_DATE_")+11\,headlines[0].indexOf("START_DATE_")+19)+"_"+filename.substring(filename.length()-31);
-filename.substring(0\, filename.length()-32);
-incomingFolder = /test/filenameupdate/input/
+file.name=filename.substring(0\,filename.length()-32)+"_"+headlines[0].substring(headlines[0].indexOf("START_DATE_")+11\,headlines[0].indexOf("START_DATE_")+19)+"_"+filename.substring(filename.length()-31);filename.substring(0\,filename.length()-32);
 headlines = 5
 taillines = 5
