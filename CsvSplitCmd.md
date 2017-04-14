@@ -12,7 +12,7 @@ split the .cvs file
 
 **Output**
 
-Reduce result
+The result from reduced 
 
 ### Parameters Introduction
 1. split.keys : the split keys
