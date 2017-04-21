@@ -16,6 +16,7 @@ At present, it is no custom parameters.
 
 ## Sample
 schema.file=/etltest/csvnorm/schema
+
 file.table.map=filename.substring(0\,filename.indexOf('-r-'))
 
  
