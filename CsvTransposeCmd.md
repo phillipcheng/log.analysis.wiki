@@ -11,20 +11,23 @@ CsvTransposeCmd main features are as follows:
 
 ####  Input
 
-Requires transpose column to process the data file.   
+Requires transpose column to process the data file.  
+``` 
 For example:   
 filename is f1,data are as follows:   
 lcp-1,1,A  
 lcp-1,2,B   
 lcp-1,3,C     
+```
 The configuration is column.name.fields "2",column.value.fields "1",group.fields "0".           
 ####  Output
-CsvTransposeCmd processed files.    
+CsvTransposeCmd processed files.  
+```  
 For example:   
 output filename f1_transpose:   
 lcp-1,1,2,3        
 The fields of the file: server, A ,B ,C     
-
+```
 ###  Parameters Introduction
 1. originTableName    
 Store the origin configured table name or splited table name.  
@@ -48,6 +51,7 @@ To indicate since where position of the table to start the transpose work. E.g.
 used to output the result into different files, if not configuration, all expose into single file.  
 
 ###  Sample
+```
 schema.file=/pde-VVERSIONN/statfile/lib/stat.schema     
 skip.header=true     
 with.trailing.delimiter=false     
@@ -60,7 +64,7 @@ field.name.mapping.exp=fieldName.split("_")[1]
 table.field.transpose.start.index=3     
 output.filename.exp=originTableName+"_"+filename.substring(filename.lastIndexOf("_")+1\)     
 output.type=multiple  
-
+```
 The function of this configuration is   
 group.fields=0-2;4       columns 1-3 and 5 as group fields,    
 column.name.fields=3     column 4 as transfer column name      
