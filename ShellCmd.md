@@ -22,21 +22,35 @@ it depends on shell script.
 
 ## Sample 
 ### UNIX OS
-   `srcfolder:/tmp/original
+    srcfolder:/tmp/original
 
     destfolder:/tmp/backupfolder
 
-    command=bash /tmp/copyfile.sh $srcfolder $destfolder $key`
+    command=bash /tmp/copyfile.sh $srcfolder $destfolder $key
 
   invoke the shell commnad via MapReduce.
   This cmd will replace the attributes and execute the cmd.
 
 ### Window OS
 
-    `srcfolder:C:\\TestShell\\original
+    srcfolder:C:\\TestShell\\original
 
     destfolder:C:\\TestShell\\backupfolder
 
     #responsibility of the mr.command: process the input file from [rawinput.folder]
 
-    command=C:\\Users\\copyFile.bat $srcfolder $destfolder $key`
+    command=C:\\Users\\copyFile.bat $srcfolder $destfolder $key
+
+### Remote Sftp
+
+    sftp.host=192.85.247.104,sftp.user=dbadmin,src.file=/data/test/sftp/recieved/RTDB_ACCESS.monday,
+
+    sftp.host=192.85.247.104,sftp.user=dbadmin,src.file=/data/test/sftp/recieved/RTDB_ACCESS.friday,
+    
+
+    srcfolder:C:\\TestShell\\original
+
+     destfolder:C:\\TestShell\\backupfolder
+
+     command=C:\\Users\\copyFile.bat $srcfolder $destfolder $sftp.host $sftp.user $src.file
+    
