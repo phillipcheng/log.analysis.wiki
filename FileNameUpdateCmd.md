@@ -22,10 +22,29 @@ Source file folder
 ```
 incomingFolder='/data/femtocell/platformfiles/'
 ```
-2. file.name : File name modification rule , to make the new file name
-3. headlines :  the header lines
-4. taillines : the tail lines
+**2. file.name **
 
+File name modification rule , to make the new file name
+
+```
+file.name = 'filename.substring(0\, filename.length()-32)+"_"+headlines[0].substring(headlines[0].indexOf("START_DATE_")+11\,headlines[0].indexOf("START_DATE_")+19)+"_"+filename.substring(filename.length()-31);
+filename.substring(0\, filename.length()-32);'
+```
+
+**3. headlines **
+
+the lines number from begin
+
+```
+headlines = 5 
+```
+**4. taillines**
+
+the lines number to end
+
+```
+taillines= 5 
+```
 
 ### Sample
 1. incomingFolder = /test/filenameupdate/input/
