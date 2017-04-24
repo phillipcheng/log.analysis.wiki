@@ -24,7 +24,6 @@ v2,3
 
 ###  Filter Records
 Get the records we need from the source file by adding the following parameters
-
 ```
     table.key=Table
     tablename.mapping.exp=originTableName+\"_LOG\"
