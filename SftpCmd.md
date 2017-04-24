@@ -73,15 +73,42 @@ Set the sftp parameter ：getRetryTimes=2,connectRetryTimes=2,getRetryWait=1000,
 sftp.folder.recursive    
    #Whether to recursively find sftp source data file directory, defaultValue=false.
 ```
+```
+Example:    
+```
+```
+sftp.folder.recursive=true
+```
+```
+The configuration is equal to true recursion to the subdirectory to find the source data directory.
+```
 ####  file.filter
 ```  
 file.filter      
    #Set up file filtering rules.   
 ```
+```
+Example:    
+```
+```
+file.filter='*'
+```
+```
+Configure the sftp filtering rule is '*', all files.
+```
 ####  sftp.clean
 ```     
 sftp.clean                                        
    #Whether to clean the source directory,if it is true,clean after sftp end.   
+```
+```
+Example:    
+```
+```
+sftp.clean=true
+```
+```
+When configured as true, the source file is cleared after the source file is upload.
 ```    
 ####  file.limit  
 ```                                      
