@@ -113,24 +113,69 @@ When configured as true, the source file is cleared after the source file is upl
 ####  file.limit  
 ```                                      
    #sftp file limit  defaultValue is 0.  
+```
+```
+Example:    
+```
+```
+file.limit=1
+```
+```
+Sftp only takes one file.
 ```        
 ####  delete.only   
 ```                                    
    #delete source files without tranfer them.         
 ```
+```
+Example:    
+```
+```
+file.limit=1
+```
+```
+Sftp only takes one file.
+``` 
 
 ####  sftp.names.only  
 ```                                 
    #when only return name, then the file can't be cleaned since someone is going to get this later and remove it by himself.        
 ```
+```
+Example:    
+```
+```
+file.limit=1
+```
+```
+Sftp only takes one file.
+``` 
 ####  output.key 
 ```                                       
    #the group name/output key of the files. Set the sftp input key value to distinguish between different data sources,  defaultValue="default".    
 ```
+```
+Example:    
+```
+```
+output.key=cpu
+```
+```
+Set the output key value is cpu,used to distinguish between other files.
+``` 
 ####  from.local   
 ```                                     
    #copy to hdfs from local folder, for windows based testing, hard to setup sftp server, defaultValue="false".   
 ```
+```
+Example:    
+```
+```
+output.key=cpu
+```
+```
+Set the output key value is cpu,used to distinguish between other files.
+``` 
 ###  Sample 1   
 ```
 incoming.folder='/pde/rawinput/' + WFID + '/'   
