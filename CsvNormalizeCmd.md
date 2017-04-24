@@ -11,6 +11,8 @@ Various data files that need to be processed.
 ### Output
 CsvNormalizeCmd processed files.
 
+## Parameters Introduction
+At present, it is no custom itself parameters .
 ### schema file path
 `Example1: `
 
@@ -54,8 +56,6 @@ CsvNormalizeCmd processed files.
 
 `define table field data type as above`
 
-## Parameters Introduction
-At present, it is no custom parameters.
 
 ## Sample
 
