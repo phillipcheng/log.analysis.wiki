@@ -2,7 +2,7 @@
 
 ### Purpose & Brief Description
 
-Modify the file name  by yourself
+Create a new file with the yourself  file name
 
 ### Input/Output
 
