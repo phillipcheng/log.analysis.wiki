@@ -85,6 +85,7 @@ Example:
 ```
 join.type=left
 ```
+```
 Set the join type, left is the left association.
 ```
 ####  groupkey.output.flag  
