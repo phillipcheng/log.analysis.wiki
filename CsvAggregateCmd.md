@@ -62,7 +62,9 @@ the old table name before aggregate.
 2. new.table     
 the new table name after aggregate.
 ```
+```
 Example:    
+```
 ```
 old.table=SPA_1;SPA_2;SPA_3
 new.table=SPA_merge  
