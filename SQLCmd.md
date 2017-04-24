@@ -14,7 +14,7 @@ sql script
 null
 
 ### Parameters Introduction
-**1. driver **
+**1. driver**
 
 the JDBC driver
 
