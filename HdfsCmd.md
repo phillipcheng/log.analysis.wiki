@@ -1,5 +1,4 @@
 ## HdfsCmd
-![](https://raw.githubusercontent.com/phillipcheng/log.analysis/master/bdap-engine/pic/hdfscmd.png)
 
 ###  Purpose & Brief Description  
 User can uses hdfscmd to operate the hdfs directory.  
