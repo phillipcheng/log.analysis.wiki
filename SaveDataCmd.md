@@ -2,7 +2,7 @@
 
 ### Purpose & Brief Description
 
-execute script to save data
+Save the contents
 
 ### Input/Output
 
