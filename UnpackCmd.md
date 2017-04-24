@@ -25,7 +25,7 @@ input.file.filter='*.zip *.jar *.tar.gz'
 output.file.filter='*.csv *.txt'   
 output.file.format=sequence  
 
-### test
+### Sample test
 <table border="1">
 <tr>
 <td>properties config</td>
