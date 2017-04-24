@@ -57,7 +57,7 @@ the output file name prefixs
 output.file.prefixs=result1,result2
 ```
 ### sample
-
+Connect to the database and execute the statement "select 100 ,200 ,300 from tb_name_" and "select 400,500,600 from tb_name_2". at last get the result the file of result_1.***** and result_2****.
 1. driver = com.vertica.jdbc.Driver
 2. url = jdbc:vertica://192.XXX.XXX.XXX:5433/XXXXX
 3. user =  XXX
