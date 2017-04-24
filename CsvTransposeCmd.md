@@ -29,6 +29,29 @@ lcp-1,1,2,3
 The fields of the file: server, A ,B ,C     
 ```
 ###  Parameters Introduction
+####  Field Configuration
+```
+1.group.fields    
+Group of columns output.
+2. column.name.fields & column.value.fields   
+column.name.fields  & column.name.fields appear in pair to indicate which column's value need to transfer to column name and which column's value need to be filled into the new column. 
+```
+```
+Example:    
+```
+```
+group.fields=0-2;4
+column.name.fields=3
+column.value.fields=5
+```
+```
+group.fields=0-2;4       columns 1-3 and 5 as group fields,    
+column.name.fields=3     column 4 as transfer column name      
+column.value.fields=5    column 6 as transfer column value      
+The data is transposed according to the above configuration.
+```
+
+
 ```
 1. originTableName    
 Store the origin configured table name or splited table name.  
