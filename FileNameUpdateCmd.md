@@ -15,7 +15,11 @@ the source file
 the new file
 
 ### Parameters Introduction
-1. incomingFolder : upload folder
+**1. incomingFolder**
+Source file folder
+```
+incomingFolder='/data/femtocell/platformfiles/'
+```
 2. file.name : File name modification rule , to make the new file name
 3. headlines :  the header lines
 4. taillines : the tail lines
