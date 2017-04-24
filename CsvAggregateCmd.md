@@ -88,8 +88,6 @@ join.type=left
 ```
 Set the join type, left is the left association.
 ```
-```
-
   
 ###  Sample1
 ```
