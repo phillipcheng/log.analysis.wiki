@@ -143,8 +143,10 @@ sftp.getRetryTimes=2
 sftp.connectRetryTimes=2  
 sftp.getRetryWait=1000  
 sftp.connectRetryWait=1000  
-```    
+```  
+```  
 The function of this configuration is from the remote host four different files inside the directory(/data/pde/raw/aj2/,/data/pde/raw/bbg/,/data/pde/raw/ch2/,/data/pde/raw/slk/) to take the data file to the server HDFS path ('/pde/rawinput/' + WFID + '/')      
+```
 
 ###  Sample 2  
 ```
@@ -162,4 +164,6 @@ output.key=memory
 output.key=process    
 output.key=network      
 ```
-The function of this configuration is according to the configuration of the output.key, 5 different file classification storage.   
+```
+The function of this configuration is according to the configuration of the output.key, 5 different file classification storage. 
+```  
