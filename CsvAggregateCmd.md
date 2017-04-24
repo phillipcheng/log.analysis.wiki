@@ -69,9 +69,11 @@ Example:
 old.table=SPA_1;SPA_2;SPA_3
 new.table=SPA_merge  
 ```
+```
 Set the old table is SPA_1,SPA_2,SPA_3.  
 Set the new table is SPA_merge.   
 ```
+
 ####  join.type      
 ```
 join.type      
