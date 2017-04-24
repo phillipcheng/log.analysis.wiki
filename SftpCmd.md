@@ -131,10 +131,10 @@ Sftp only takes one file.
 Example:    
 ```
 ```
-file.limit=1
+delete.only=true
 ```
 ```
-Sftp only takes one file.
+If set delete.only is true,delete source files without tranfer them.
 ``` 
 
 ####  sftp.names.only  
@@ -145,10 +145,10 @@ Sftp only takes one file.
 Example:    
 ```
 ```
-file.limit=1
+sftp.names.only=true
 ```
 ```
-Sftp only takes one file.
+If set sftp.names.only is true,the file can't be cleaned since someone is going to get this later and remove it by himself.
 ``` 
 ####  output.key 
 ```                                       
@@ -171,10 +171,10 @@ Set the output key value is cpu,used to distinguish between other files.
 Example:    
 ```
 ```
-output.key=cpu
+from.local=true
 ```
 ```
-Set the output key value is cpu,used to distinguish between other files.
+If set from.local is true,copy files to hdfs from local folder.
 ``` 
 ###  Sample 1   
 ```
