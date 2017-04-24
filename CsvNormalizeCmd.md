@@ -34,7 +34,7 @@ At present, it is no custom itself parameters .
     "MyCore_" : [ "endTime", "duration", "SubNetwork", "ManagedElement", "Machine", "MyCore", "UUID", "VS.avePerCoreCpuUsage", "VS.peakPerCoreCpuUsage", "VS.xPerCoreCpuUsage", "VS.yPerCoreCpuUsage" ]
   }`
 
-`map table name and attribute name`
+map table name and attribute name
 
 ### table field type
 `Example4`
@@ -54,7 +54,7 @@ At present, it is no custom itself parameters .
       "aggrType" : "NONE"
     }, ......`
 
-`define table field data type as above`
+define table field data type as above
 
 
 ## Sample
