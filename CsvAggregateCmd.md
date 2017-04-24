@@ -88,16 +88,9 @@ join.type=left
 ```
 Set the join type, left is the left association.
 ```
-####  groupkey.output.flag  
-```
-groupkey.output.flag    
-set the “group by” key output flag.  
-```
-```
-Example:    
-```
 ```
 
+  
 ###  Sample1
 ```
 vars=ftmap     
