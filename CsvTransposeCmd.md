@@ -45,35 +45,72 @@ column.name.fields=3
 column.value.fields=5
 ```
 ```
-group.fields=0-2;4       columns 1-3 and 5 as group fields,    
+group.fields=0-2;4       columns 1-3 and column 5 as group fields,    
 column.name.fields=3     column 4 as transfer column name      
 column.value.fields=5    column 6 as transfer column value      
 The data is transposed according to the above configuration.
 ```
-
-
+####  Table  Configuration
 ```
-1. originTableName    
-Store the origin configured table name or splited table name.  
-2. fieldName   
-the table.field's name in logic schema.   
-3. group.fields    
-Group of columns output.       
-4. column.name.fields & column.value.fields   
-column.name.fields  & column.name.fields appear in pair to indicate which column's value need to transfer to column name and which column's value need to be filled into the new column.     
-5. table.name    
-Used only when split.table.fields is not used, to specify the output result table schema.  
-6. split.table.fields    
-Use specified fields as table name, it must be subset of group.fields.  
-7. table.name.mapping.exp    
+1. table.name.mapping.exp    
 according to it, mapping schema table name, to table.name.  
-8. field.name.mapping.exp   
-according to it, mapping schema field name, to column.name.  
-9. table.field.transpose.start.index    
-To indicate since where position of the table to start the transpose work. E.g.   
-10. output.filename.exp     
-used to output the result into different files, if not configuration, all expose into single file.  
+2. field.name.mapping.exp   
+according to it, mapping schema field name, to column.name.
 ```
+```
+Example:    
+```
+```
+table.name.mapping.exp="STAT_GROUP_"+originTableName
+field.name.mapping.exp=fieldName.split("_")[1]
+```
+```
+Set the table name mapping expression is "STAT_GROUP_"+originTableName.
+Set the field name mapping expression is fieldName.split("_")[1].
+```
+####  split.table.fields
+```
+split.table.fields    
+Use specified fields as table name, it must be subset of group.fields. 
+```
+```
+Example:    
+```
+```
+split.table.fields=2
+```
+```
+Set split.table.fields is the third field,the field as table name.
+```
+####  table.field.transpose.start.index
+```
+table.field.transpose.start.index   
+To indicate since where position of the table to start the transpose work. 
+```
+```
+Example:    
+```
+```
+table.field.transpose.start.index=3 
+```
+```
+Set table.field.transpose.start.index is the fourth field,the fourth field of the table to start the transpose work.
+```
+####  output.filename.exp
+```
+output.filename.exp  
+used to output the result into different files, if not configuration, all expose into single file. 
+```
+```
+Example:    
+```
+```
+output.filename.exp=originTableName+"_"+filename.substring(filename.lastIndexOf("_")+1\)
+```
+```
+Set output filename expression is originTableName+"_"+filename.substring(filename.lastIndexOf("_")+1\).
+```
+
 ###  Sample
 ```
 schema.file=/pde-VVERSIONN/statfile/lib/stat.schema     
