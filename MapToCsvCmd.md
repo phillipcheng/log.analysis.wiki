@@ -20,7 +20,6 @@ v2,3
 
     NOTE：This is the source file for all of the following examples
     Table=SPC_TOKENS,EventTimestamp=1489774196219,SPC_MDN=9728375612
-    Table=SPC_IMS_PRIDS,EventTimestamp=1489774196224,SPC_MDN=9728321532
     Table=SPC_METOKEN,EventTimestamp=1489774196277,SPC_MDN=9728372321
 
 ###  Filter Records
@@ -32,12 +31,11 @@ Get the records we need from the source file by adding the following parameters
     tables=SPC_TOKENS_LOG SPC_IMS_PRIDS_LOG
 ```
     "table.key" specifies which field to filter, 
-    we get the value of "Table" field as originTableName
+    here we get SPC_TOKENS SPC_METOKEN
     "tablename.mapping.exp" maps the value "originTableName" to a new name. 
-    Here originTableName is mapped to originTableName+\"_LOG\"
+    here we get SPC_TOKENS_LOG SPC_METOKEN_LOG
     "tables" shows the filter condition to filter the records we need.
-    Here it filters the records meeting "Table" equals SPC_TOKENS or SPC_IMS_PRIDS.
-
+    Here we get the record Table=SPC_TOKENS,EventTimestamp=...
 #### Schema file
 a file defined the fields of csv file.
 
