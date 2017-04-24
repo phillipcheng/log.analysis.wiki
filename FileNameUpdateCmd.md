@@ -15,7 +15,7 @@ the source file
 the new file
 
 ### Parameters Introduction
-###1. incomingFolder
+**1. incomingFolder**
 
 Source file folder
 
