@@ -42,14 +42,14 @@ the JDBC password
 ```
 password=password
 ```
-**5. sqls **
+**5. sqls**
 
 the sql script for execute(split with ',' and  end with ';')
 
 ```
 sqls=create schema if not exists sqlexeccmdtestschema,select * from t....;
 ```
-**6. output.file.prefixs  **
+**6. output.file.prefixs**
 
 the output file name prefixs
 
