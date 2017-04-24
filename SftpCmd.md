@@ -68,26 +68,39 @@ Upload to HDFS path is /pde/rawinput/' + WFID + '/ (WFID is the workflow ID).
 sftp source data file directory is /data/pde/raw/aj2/,/data/pde/raw/bbg/,/data/pde/raw/ch2/,/data/pde/raw/slk/
 Set the sftp parameter ：getRetryTimes=2,connectRetryTimes=2,getRetryWait=1000,connectRetryWait=1000
 ```
-
-7. sftp.folder.recursive    
-   #Whether to recursively find sftp source data file directory, defaultValue=false.   
-8. file.filter      
-   #Set up file filtering rules.   
-
-### 
+####sftp.folder.recursive
 ```
-     
-13. sftp.clean                                        
-   #Whether to clean the source directory,if it is true,clean after sftp end.       
-14. file.limit                                        
-   #sftp file limit  defaultValue is 0.          
-15. delete.only                                       
+sftp.folder.recursive    
+   #Whether to recursively find sftp source data file directory, defaultValue=false.
+```
+####file.filter
+```  
+file.filter      
+   #Set up file filtering rules.   
+```
+####sftp.clean
+```     
+sftp.clean                                        
+   #Whether to clean the source directory,if it is true,clean after sftp end.   
+```    
+```
+####file.limit                                        
+   #sftp file limit  defaultValue is 0.  
+```        
+```
+####delete.only                                       
    #delete source files without tranfer them.         
-16. sftp.names.only                                   
+```
+```
+####sftp.names.only                                   
    #when only return name, then the file can't be cleaned since someone is going to get this later and remove it by himself.        
-17. output.key                                        
+```
+```
+####output.key                                        
    #the group name/output key of the files. Set the sftp input key value to distinguish between different data sources,  defaultValue="default".    
-18. from.local                                        
+```
+```
+####from.local                                        
    #copy to hdfs from local folder, for windows based testing, hard to setup sftp server, defaultValue="false".   
 
 ###  Sample 1   
@@ -102,24 +115,7 @@ sftp.getRetryTimes=2
 sftp.connectRetryTimes=2  
 sftp.getRetryWait=1000  
 sftp.connectRetryWait=1000  
-```
-Configure sftp host ip,user name, password, port information.
-```
-sftp.host=192.168.0.1  
-sftp.user=abc  
-sftp.port=22  
-sftp.pass=123  
-```
-Upload to HDFS path is /pde/rawinput/' + WFID + '/ (WFID is the workflow ID).
-```
-incoming.folder='/pde/rawinput/' + WFID + '/'   
-```
-sftp source data file directory is /data/pde/raw/aj2/,/data/pde/raw/bbg/,/data/pde/raw/ch2/,/data/pde/raw/slk/
-```
-sftp.folder=/data/pde/raw/aj2/,/data/pde/raw/bbg/,/data/pde/raw/ch2/,/data/pde/raw/slk/  
-```
-     
-      
+```    
 The function of this configuration is from the remote host four different files inside the directory(/data/pde/raw/aj2/,/data/pde/raw/bbg/,/data/pde/raw/ch2/,/data/pde/raw/slk/) to take the data file to the server HDFS path ('/pde/rawinput/' + WFID + '/')      
 
 ###  Sample 2  
@@ -138,6 +134,4 @@ output.key=memory
 output.key=process    
 output.key=network      
 ```
-          
-        
 The function of this configuration is according to the configuration of the output.key, 5 different file classification storage.   
