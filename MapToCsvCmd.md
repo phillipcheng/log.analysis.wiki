@@ -19,7 +19,7 @@ v2,3
 ###  Parameters Introduction
 ###  Filter Records
 Get the records we need from the source file by adding the following parameters
-
+```
   table.key=Table<br>
   tablename.mapping.exp=originTableName+\"_LOG\"<br>
   tables=SPC_TOKENS_LOG SPC_IMS_PRIDS_LOG<br>
