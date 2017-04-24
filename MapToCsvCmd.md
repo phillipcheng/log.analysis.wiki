@@ -47,7 +47,7 @@ a file defined the fields of csv file.
 
     Example 1:
 ```
-this is part of the spc.schema: ("SPC_TOKENS_LOG" : [ "TABLE_NAME","EVENT_TIME", "SPC_MDN"]) 
+part of the spc.schema: ("SPC_TOKENS_LOG" : [ "TABLE_NAME","EVENT_TIME", "SPC_MDN"]) 
 ```
     it shows that the the fields are TABLE_NAME,EVENT_TIME,SPC_MDN.
 #### define the default value 
@@ -57,15 +57,15 @@ define the default value when the field value is null.
 ```
 default.value=blank
 ```
-    it will be "default" when the some file value is null. 
+    it will be "default" when the the filed value is null. 
 #### chaging the format of value	
-define the default value when the field value is null.
+format the value of csv.
 
     Example 1:
 ```
 SPC_TOKENS_LOG.setWhenExist=SPC_DATE:SPC_TIMESTAMP:"2012-01-01"
 ```
-    it will set the value of SPC_DATE to "2012-01-01" and it should meet the condition: "table.equals(SPC_TOKENS)"
+    it will set the value of SPC_DATE to "2012-01-01" if the record meets the condition: "table.equals(SPC_TOKENS)"
 ###  Sample 1   
 tables=SPC_TOKENS_LOG
 table.key=Table
