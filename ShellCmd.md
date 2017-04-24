@@ -20,10 +20,23 @@ it depends on shell script.
     invoke the command to process logic.
 
 
-## Sample 1 
-    srcfolder:/tmp/original
+## Sample 
+### UNIX OS
+   `srcfolder:/tmp/original
+
     destfolder:/tmp/backupfolder
-    command=bash /tmp/copyfile.sh $srcfolder $destfolder $key
+
+    command=bash /tmp/copyfile.sh $srcfolder $destfolder $key`
 
   invoke the shell commnad via MapReduce.
   This cmd will replace the attributes and execute the cmd.
+
+### Window OS
+
+    `srcfolder:C:\\TestShell\\original
+
+    destfolder:C:\\TestShell\\backupfolder
+
+    #responsibility of the mr.command: process the input file from [rawinput.folder]
+
+    command=C:\\Users\\copyFile.bat $srcfolder $destfolder $key`
