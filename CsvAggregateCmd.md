@@ -29,6 +29,7 @@ lcp-1,0,10,10,0
 lcp-2,0,5,5,0  
 ```
 ###  Parameters Introduction
+```
 1. input.endwithcomma   
 defaultvalue=false  If the end of the data is "," as the end, you need to set it to true.      
 2. aggr.op      
@@ -47,7 +48,7 @@ the new table name after aggregate.
 Set the join type.  
 9. groupkey.output.flag    
 set the “group by” key output flag.  
-
+```
 
 ###  Sample1
 ```
