@@ -11,12 +11,69 @@ Various data files that need to be processed.
 ### Output
 CsvNormalizeCmd processed files.
 
+### schema file path
+`Example1: `
+
+`schema.file=/etltest/csvnorm/schema`
+
+`schema config file path`
+
+### data file and table
+`Example2`
+
+`file.table.map=filename.substring(0\,filename.indexOf('-r-'))`
+
+`find table name by data file name`
+
+### define table field
+`Example3`
+
+`"attrNameMap" : {
+    "MyCore_" : [ "endTime", "duration", "SubNetwork", "ManagedElement", "Machine", "MyCore", "UUID", "VS.avePerCoreCpuUsage", "VS.peakPerCoreCpuUsage", "VS.xPerCoreCpuUsage", "VS.yPerCoreCpuUsage" ]
+  }`
+
+`map table name and attribute name`
+
+### table field type
+`Example4`
+
+`"attrTypeMap" : {
+    "MyCore_" : [ {
+      "type" : "TIMESTAMP",
+      "size" : 0,
+      "precision" : 0,
+      "scale" : 0,
+      "aggrType" : "NONE"
+    },  {
+      "type" : "STRING",
+      "size" : 10,
+      "precision" : 0,
+      "scale" : 0,
+      "aggrType" : "NONE"
+    }, ......`
+
+`define table field data type as above`
+
 ## Parameters Introduction
 At present, it is no custom parameters.
 
 ## Sample
-schema.file=/etltest/csvnorm/schema
 
-file.table.map=filename.substring(0\,filename.indexOf('-r-'))
+### properties file 
+`schema.file=/etltest/csvnorm/schema`
+
+`file.table.map=filename.substring(0\,filename.indexOf('-r-'))`
+
+### schema-index.schema file
+
+`{
+  "tableIdNameMap" : {
+    "MyCore_" : "MyCore_"
+  },
+  "attrIdNameMap" : { },
+  "attrNameMap" : { },
+  "attrTypeMap" : { },
+  "index" : true
+}`
 
  
