@@ -45,7 +45,9 @@ input.endwithcomma=true
 ```
 ### sample
 if the word length range is between [5-6]
+
 excute the following two steps:
+
 1.make the word excute "replace('-','_')", 
 2.make the word  excute the express 'split.keys.reduce.exp'
 
