@@ -2,7 +2,7 @@
 
 ### Purpose & Brief Description
 
-Save the contents
+save the result into the file
 
 ### Input/Output
 
