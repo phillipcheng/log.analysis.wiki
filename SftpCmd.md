@@ -74,6 +74,23 @@ sftp.connectRetryTimes=2
 sftp.getRetryWait=1000  
 sftp.connectRetryWait=1000  
 ```
+```
+sftp.host=192.168.0.1  
+sftp.user=abc  
+sftp.port=22  
+sftp.pass=123  
+```
+Configure sftp host ip,user name, password, port information.
+```
+incoming.folder='/pde/rawinput/' + WFID + '/'   
+```
+Upload to HDFS path is /pde/rawinput/' + WFID + '/ (WFID is the workflow ID).
+```
+sftp.folder=/data/pde/raw/aj2/,/data/pde/raw/bbg/,/data/pde/raw/ch2/,/data/pde/raw/slk/  
+```
+sftp source data file directory is /data/pde/raw/aj2/,/data/pde/raw/bbg/,/data/pde/raw/ch2/,/data/pde/raw/slk/
+
+
 The function of this configuration is from the remote host four different files inside the directory(/data/pde/raw/aj2/,/data/pde/raw/bbg/,/data/pde/raw/ch2/,/data/pde/raw/slk/) to take the data file to the server HDFS path ('/pde/rawinput/' + WFID + '/')      
 
 ###  Sample 2  
