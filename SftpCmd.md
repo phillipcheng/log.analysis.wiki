@@ -37,7 +37,15 @@ sftpout(path)  /pde/stat/rawinput/'WFID'/file1,file2
 5. sftp.pass   
    #sftp password   
 6. sftp.folder   
-   #sftp source data file directory 
+   #sftp source data file directory   
+7. sftp.getRetryTimes                                
+   #sftp retry time  defaultValue="3".        
+8. sftp.getRetryWait                                 
+   #sftp retry wait  defaultValue="10000".        
+9. sftp.connectRetryTimes                            
+   #sftp connect retry time  defaultValue="3".      
+10. sftp.connectRetryWait                             
+   #sftp connect retry wait  defaultValue="15000". 
 ```
 ```
 Example:    
@@ -48,26 +56,27 @@ sftp.host=192.168.0.1
 sftp.user=abc   
 sftp.port=22  
 sftp.pass=123     
-sftp.folder=/data/pde/raw/aj2/,/data/pde/raw/bbg/,/data/pde/raw/ch2/,/data/pde/raw/slk/    
+sftp.folder=/data/pde/raw/aj2/,/data/pde/raw/bbg/,/data/pde/raw/ch2/,/data/pde/raw/slk/
+sftp.getRetryTimes=2   
+sftp.connectRetryTimes=2     
+sftp.getRetryWait=1000     
+sftp.connectRetryWait=1000    
 ```
 ```
 Configure sftp host ip,user name, password, port information.
 Upload to HDFS path is /pde/rawinput/' + WFID + '/ (WFID is the workflow ID).
 sftp source data file directory is /data/pde/raw/aj2/,/data/pde/raw/bbg/,/data/pde/raw/ch2/,/data/pde/raw/slk/
+Set the sftp parameter ：getRetryTimes=2,connectRetryTimes=2,getRetryWait=1000,connectRetryWait=1000
 ```
 
 7. sftp.folder.recursive    
    #Whether to recursively find sftp source data file directory, defaultValue=false.   
 8. file.filter      
    #Set up file filtering rules.   
-9. sftp.getRetryTimes                                
-   #sftp retry time  defaultValue="3".        
-10. sftp.getRetryWait                                 
-   #sftp retry wait  defaultValue="10000".        
-11. sftp.connectRetryTimes                            
-   #sftp connect retry time  defaultValue="3".      
-12. sftp.connectRetryWait                             
-   #sftp connect retry wait  defaultValue="15000".      
+
+### 
+```
+     
 13. sftp.clean                                        
    #Whether to clean the source directory,if it is true,clean after sftp end.       
 14. file.limit                                        
