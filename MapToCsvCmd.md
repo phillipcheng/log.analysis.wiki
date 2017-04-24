@@ -25,9 +25,9 @@ Get the records we need from the source file by adding the following parameters
 
     Example spc.schema:
 ```
-    table.key=Table
-    tablename.mapping.exp=originTableName+\"_LOG\"
-    tables=SPC_TOKENS_LOG SPC_IMS_PRIDS_LOG
+table.key=Table
+tablename.mapping.exp=originTableName+\"_LOG\"
+tables=SPC_TOKENS_LOG SPC_IMS_PRIDS_LOG
 ```
     "table.key" specifies which field to filter, 
     here we get SPC_TOKENS SPC_METOKEN
