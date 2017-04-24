@@ -23,7 +23,7 @@ v2,3
 ####  Filter Records
 Get the records we need from the source file by adding the following parameters
 
-    Example spc.schema:
+    Example 1:
 ```
 table.key=Table
 tablename.mapping.exp=originTableName+\"_LOG\"
