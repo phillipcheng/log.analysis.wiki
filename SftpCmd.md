@@ -83,23 +83,24 @@ file.filter
 sftp.clean                                        
    #Whether to clean the source directory,if it is true,clean after sftp end.   
 ```    
-```
-####  file.limit                                        
+####  file.limit  
+```                                      
    #sftp file limit  defaultValue is 0.  
 ```        
-```
-####  delete.only                                       
+####  delete.only   
+```                                    
    #delete source files without tranfer them.         
 ```
-```
-####  sftp.names.only                                   
+
+####  sftp.names.only  
+```                                 
    #when only return name, then the file can't be cleaned since someone is going to get this later and remove it by himself.        
 ```
-```
-####  output.key                                        
+####  output.key 
+```                                       
    #the group name/output key of the files. Set the sftp input key value to distinguish between different data sources,  defaultValue="default".    
 ```
-```
+
 ####  from.local                                        
    #copy to hdfs from local folder, for windows based testing, hard to setup sftp server, defaultValue="false".   
 
