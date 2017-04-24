@@ -33,9 +33,9 @@ tables=SPC_TOKENS_LOG SPC_IMS_PRIDS_LOG
 #### Schema file
 a file defined the fields of csv file.
 
-    Example 1:
+    Example spc.schema:
 ```
-part of the spc.schema: ("SPC_TOKENS_LOG" : [ "TABLE_NAME","EVENT_TIME", "SPC_MDN"]) 
+("SPC_TOKENS_LOG" : [ "TABLE_NAME","EVENT_TIME", "SPC_MDN"]) 
 ```
     it defines the fields of csv file: TABLE_NAME,EVENT_TIME,SPC_MDN.
 #### define the default value 
@@ -55,11 +55,11 @@ SPC_TOKENS_LOG.setWhenExist=SPC_DATE:SPC_TIMESTAMP:"2012-01-01"
 ```
     it will set the value of SPC_DATE to "2012-01-01" if the record meets the condition: "table.equals(SPC_TOKENS)"
 ###  Sample 1   
-tables=SPC_TOKENS_LOG
-table.key=Table
-default.value=blank
-table.wildcard=_LOG
-tablename.mapping.exp=originTableName+\"_LOG\"
-table.common.setWhenExist=EVENT_TIMESTAMP:EventTimestamp:groupfun.convertTimeStampToString(record.EventTimestamp\,'YYYY-MM-dd HH:mm:ss'\,'GMT')
+tables=SPC_TOKENS_LOG<br>
+table.key=Table<br>
+default.value=blank<br>
+table.wildcard=_LOG<br>
+tablename.mapping.exp=originTableName+\"_LOG\"<br>
+table.common.setWhenExist=EVENT_TIMESTAMP:EventTimestamp:groupfun.convertTimeStampToString(record.EventTimestamp\,'YYYY-MM-dd HH:mm:ss'\,'GMT')<br>
 
 this converts the SPC_TOKENS records to csv file. it's default value is blank and it formats the EVENT_TIMESTAMP.
