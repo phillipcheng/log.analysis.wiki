@@ -25,21 +25,21 @@ User can map table name to a new name.
 tablename.mapping.exp=originTableName+\"_LOG\"
 ```
     map the table name to originName_LOG
-#### mapping table name array 
+#### an array of mapping table name 
 define a array of mapping table name.
 
     Example 1:
 ```
 tables=SPC_TOKENS_LOG SPC_IMS_PRIDS_LOG
 ```
-    there are tow new talbe names:SPC_TOKENS_LOG(from SPC_TOKENS),SPC_IMS_PRIDS_LOG(SPC_IMS_PRIDS)
-#### getting table name from source file 
+    there are two new talbe names:SPC_TOKENS_LOG(from SPC_TOKENS),SPC_IMS_PRIDS_LOG(from SPC_IMS_PRIDS)
+#### getting table name from a record 
 to get table name from source file according the key.
 
     Example 1:
 ```
 table.key=Table
-and source recored like this: Table=SPC_TOKENS,EventTimestamp=1489774196219,....
+and source record like this: Table=SPC_TOKENS,EventTimestamp=1489774196219,....
 ```
     it will get the table name: SPC_TOKENS
 #### schema file
@@ -49,7 +49,7 @@ a file defined the fields of csv file.
 ```
 part of the spc.schema: ("SPC_TOKENS_LOG" : [ "TABLE_NAME","EVENT_TIME", "SPC_MDN"]) 
 ```
-    it shows that the the fields are TABLE_NAME,EVENT_TIME,SPC_MDN.
+    it defines the fields of csv file: TABLE_NAME,EVENT_TIME,SPC_MDN.
 #### define the default value 
 define the default value when the field value is null.
 
