@@ -80,3 +80,22 @@ sftp.host=192.168.0.1, sftp.user=abc, sftp.pass=123,incoming.folder='/spc/metric
 sftp.host=192.168.0.1, sftp.user=abc, sftp.pass=123,incoming.folder='/spc/metrics/networkrawinput/' + WFID + '/',sftp.folder=/data/spc/metricsfile/network_metrics/, output.key=network   
 
 The function of this configuration is according to the configuration of the output.key, 5 different file classification storage.   
+
+
+
+
+###  Columns Update
+User can merge a range of columns by specifying the merge expression.
+
+    Example 1:
+```
+col.op=u|68:(fields[68].concat('-')).concat(fields[69])
+```
+    update column 68 as join column 68, '-', and column 69
+    
+    Example 2:
+```
+col.op=u|0:(Number(fields[0])*7*24*3600 + Number(fields[1])).toString()
+```
+    column 0 is number of week since epoch, and column 1 is the time part
+    this update expression caculate the epoch time by merging these two columns
