@@ -13,13 +13,32 @@ Zip, jar, gz and other compressed files.
 Compress all the files in the file, if the seq conf set, then output seq file.
 
 ###  Parameters Introduction  
-1. input.file.filter  
-#input the file filter configuration  
-2. output.file.filter    
-#output the file filter configuration  
-3. output.file.format  
-#Output file seq format output  
 
+### input.file.filter
+input the file filter configuration 
+
+    Example 1:
+```
+input.file.filter='*.zip *.jar *.tar.gz'
+```
+    zip jar gz files was passed.  
+### output.file.filter
+output the file filter configuration 
+
+    Example 1:
+```
+output.file.filter='*.csv *.txt'
+```
+    csv txt files will be unpack.  
+### output.file.forma
+Output file seq format output 
+
+    Example 1:
+```
+output.file.format=sequence
+```
+     Output file format is sequence.  
+ 
 ###  Sample
 input.file.filter='*.zip *.jar *.tar.gz'  
 output.file.filter='*.csv *.txt'   
