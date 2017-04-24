@@ -40,6 +40,7 @@ Some input files comes with the header line, we need to skip that line for outpu
 ```
 skip.header=true
 ```
+     Skip the first line 
 ### Row Ends with comma
 Some input csv files, each line comes with an ending comma, we need to tell Command about this.
 
@@ -47,6 +48,7 @@ Some input csv files, each line comes with an ending comma, we need to tell Comm
 ```
 input.endwithcomma=true
 ```
+     remove the last empty item since row ends with comma.
 ### Row Ends with comma exp
 input.endwithcomma  Expression  
 
@@ -54,7 +56,7 @@ input.endwithcomma  Expression
 ```
 input.endwithcomma.exp=if(filename.contains("_H_")) {false} else {true}
 ```
-the system varaible "filename" (input file name) is passed
+    the system varaible "filename" (input file name) is passed
 ### Row Validation
 Some input csv files has corrupted lines not intended to be sent to output.
 We enable user to specify the row validation expression to validate each line
