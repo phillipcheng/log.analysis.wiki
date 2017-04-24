@@ -2,18 +2,23 @@
 
 ### Purpose & Brief Description
 
-save the result into the file
+save the result into a file
 
 ### Input/Output
 
 **Input**
 
-null
+the source file folder
 
 **Output**
 
-null
+save as a new file
 
 ### Parameters Introduction
-1. log.tmp.dir : script folder
-2. table.names : table name list
+**1. log.tmp.dir**
+
+ the folder to save file
+
+```
+log.tmp.dir = '/data/fetomcell/output'
+```
