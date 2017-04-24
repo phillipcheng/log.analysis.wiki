@@ -34,6 +34,23 @@ data will load into database tables.
 
     database tables name, it may be multiple table and split with comma.
 
+### table
+Example1:
+
+    table.names=MyCore_
+
+    if you want to process multiple tables, you can set value and split by comma. as below:
+
+    table.names=MyCore_,MyCore1_
+
+### SQL Function Script
+Example2:
+
+    load.sql= var dbutilclass = Java.type(\"etl.util.DBUtil\"); dbutilclass.genCopyHdfsSql(null\, logicSchema.getAttrNames(tableName)\, tableName\, dbPrefix\, rootWebHdfs\, csvFileName\, userName\, dbType)
+
+load.sql will load data from rootwebHdfs path into database.
+
+
 ## Sample 1
 
     hdfs.webhdfs.root=http://xx.xx.xx.xx:50070/webhdfs/v1
