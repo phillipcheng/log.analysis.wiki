@@ -24,6 +24,8 @@ HDFS:/pde/stat/rawinput/(incoming.folder='/pde/stat/rawinput/' + WFID + '/')    
 sftpout(path)  /pde/stat/rawinput/'WFID'/file1,file2    
 ```
 ###  Parameters Introduction
+####  Sftp common configuration  
+```
 1. incoming.folder      
    #Upload to HDFS path  
 2. sftp.host    
@@ -35,7 +37,25 @@ sftpout(path)  /pde/stat/rawinput/'WFID'/file1,file2
 5. sftp.pass   
    #sftp password   
 6. sftp.folder   
-   #sftp source data file directory  
+   #sftp source data file directory 
+```
+```
+Example:    
+```
+```
+incoming.folder='/pde/rawinput/' + WFID + '/'   
+sftp.host=192.168.0.1  
+sftp.user=abc   
+sftp.port=22  
+sftp.pass=123     
+sftp.folder=/data/pde/raw/aj2/,/data/pde/raw/bbg/,/data/pde/raw/ch2/,/data/pde/raw/slk/    
+```
+```
+Configure sftp host ip,user name, password, port information.
+Upload to HDFS path is /pde/rawinput/' + WFID + '/ (WFID is the workflow ID).
+sftp source data file directory is /data/pde/raw/aj2/,/data/pde/raw/bbg/,/data/pde/raw/ch2/,/data/pde/raw/slk/
+```
+
 7. sftp.folder.recursive    
    #Whether to recursively find sftp source data file directory, defaultValue=false.   
 8. file.filter      
