@@ -100,10 +100,9 @@ sftp.clean
 ```                                       
    #the group name/output key of the files. Set the sftp input key value to distinguish between different data sources,  defaultValue="default".    
 ```
-
 ####  from.local                                        
    #copy to hdfs from local folder, for windows based testing, hard to setup sftp server, defaultValue="false".   
-
+```
 ###  Sample 1   
 ```
 incoming.folder='/pde/rawinput/' + WFID + '/'   
