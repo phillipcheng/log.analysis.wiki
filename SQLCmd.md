@@ -7,20 +7,55 @@ Execute SQL script
 
 **Input**
 
-null
+sql script
 
 **Output**
 
 null
 
 ### Parameters Introduction
-1. driver : JDBC driver
-2. url :  JDBC url
-3. user : JDBC user
-4. password : JDBC password
-5. sqls : sql script
-6. output.file.prefixs : the output file name prefixs
+**1. driver **
 
+the JDBC driver
+
+```
+driver='com.vertica.jdbc.Driver'
+```
+**2. url** 
+
+the JDBC url
+
+```
+url=jdbc:vertica://X.X.X.X:XXXX/AAAA
+```
+**3. user **
+
+the JDBC username
+
+```
+user=username
+```
+**4. password **
+
+the JDBC password 
+
+```
+password=password
+```
+**5. sqls **
+
+the sql script for execute(split with ',' and  end with ';')
+
+```
+sqls=create schema if not exists sqlexeccmdtestschema,select * from t....;
+```
+**6. output.file.prefixs  **
+
+the output file name prefixs
+
+```
+output.file.prefixs=result1,result2
+```
 ### sample
 
 1. driver = com.vertica.jdbc.Driver
