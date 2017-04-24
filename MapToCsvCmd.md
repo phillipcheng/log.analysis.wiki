@@ -36,7 +36,7 @@ tables=SPC_TOKENS_LOG SPC_IMS_PRIDS_LOG
     "tables" shows the filter condition to filter the records we need.
     Here we get the record Table=SPC_TOKENS,EventTimestamp=...
 #### Schema file
-a file defined the fields of csv file.
+A file defined the fields of csv file.
 
     Example spc.schema:
 ```
@@ -44,7 +44,7 @@ a file defined the fields of csv file.
 ```
     it defines the fields of csv file: TABLE_NAME,EVENT_TIME,SPC_MDN.
 
-#### define the default value 
+#### Define the default value 
 define the default value when the field value is null.
 
     Example 1:
@@ -53,7 +53,7 @@ default.value=blank
 ```
     it will be "default" when the the filed value is null. 
 
-#### chaging the format of value	
+#### Chaging the format of value	
 format the value of csv.
 
     Example 1:
