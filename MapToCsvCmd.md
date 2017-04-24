@@ -29,7 +29,7 @@ tables=SPC_TOKENS_LOG SPC_IMS_PRIDS_LOG
     "tablename.mapping.exp" maps the value "originTableName" to a new name. 
     Here originTableName is mapped to originTableName+\"_LOG\"
     "tables" shows the filter condition to filter the records we need.
-    Here it filters the records meeting the the condition the value of "Table" equals SPC_TOKENS SPC_IMS_PRIDS.
+    Here it filters the records meeting "Table" equals SPC_TOKENS or SPC_IMS_PRIDS.
 #### Schema file
 a file defined the fields of csv file.
 
