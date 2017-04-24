@@ -22,3 +22,9 @@ save as a new file
 ```
 log.tmp.dir = '/data/fetomcell/output'
 ```
+### sample
+Writes files from the 'incomingFolder ' folder to the 'log.tmp.dir' folder .
+```
+1.incomingFolder = '/test/filenameupdate/input/'
+2.log.tmp.dir = '/data/fetomcell/output/'
+```
