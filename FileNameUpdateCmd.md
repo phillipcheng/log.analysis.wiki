@@ -8,11 +8,11 @@ Create a new file with the yourself  file name
 
 **Input**
 
-.csv Files list
+the source file
 
 **Output**
 
-null
+the new file
 
 ### Parameters Introduction
 1. incomingFolder : upload folder
