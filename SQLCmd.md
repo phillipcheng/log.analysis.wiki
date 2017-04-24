@@ -28,14 +28,14 @@ the JDBC url
 ```
 url=jdbc:vertica://X.X.X.X:XXXX/AAAA
 ```
-**3. user **
+**3. user**
 
 the JDBC username
 
 ```
 user=username
 ```
-**4. password **
+**4. password**
 
 the JDBC password 
 
