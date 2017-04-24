@@ -73,6 +73,8 @@ Output file type is CSV
 output.escape.csv=true
 ```
 ## Simple
+Test results can refer to the picture example 
+```
 vars=groupFun  
 groupFun=Java.type('etl.util.GroupFun')  
 input.delimiter=\\|  
@@ -80,3 +82,4 @@ col.op=u|1:groupFun.day(fields[1]\,'YYYY-MM-DD');
 col.op=i|2:fields[1].split(";")[1];  
 input.endwithcomma=false  
 output.type=multiple  
+```
