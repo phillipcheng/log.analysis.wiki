@@ -57,17 +57,15 @@ Set the aggregate field from the sixth field to the last field.
 ```
 ####  table Configuration
 ```
-6. old.table      
+1. old.table      
 the old table name before aggregate.    
-7. new.table     
+2. new.table     
 the new table name after aggregate.
 ```
 Example:    
 ```
-```
 old.table=SPA_1;SPA_2;SPA_3
 new.table=SPA_merge  
-```
 ```
 Set the old table is SPA_1,SPA_2,SPA_3.  
 Set the new table is SPA_merge.   
