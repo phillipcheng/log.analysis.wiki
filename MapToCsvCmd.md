@@ -17,11 +17,10 @@ v1,2<br>
 v2,3   
 
 ###  Parameters Introduction
-
     NOTE：This is the source file for all of the following examples
     Table=SPC_TOKENS,EventTimestamp=1489774196219,SPC_MDN=9728375612
     Table=SPC_METOKEN,EventTimestamp=1489774196277,SPC_MDN=9728372321
-###  Filter Records
+####  Filter Records
 Get the records we need from the source file by adding the following parameters
 
     Example spc.schema:
