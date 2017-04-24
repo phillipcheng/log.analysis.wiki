@@ -101,4 +101,14 @@ sftp.host=192.168.0.1, sftp.user=abc, sftp.pass=123,incoming.folder='/spc/metric
 sftp.host=192.168.0.1, sftp.user=abc, sftp.pass=123,incoming.folder='/spc/metrics/processrawinput/' + WFID + '/',sftp.folder=/data/spc/metricsfile/process_metrics/, output.key=process   
 sftp.host=192.168.0.1, sftp.user=abc, sftp.pass=123,incoming.folder='/spc/metrics/networkrawinput/' + WFID + '/',sftp.folder=/data/spc/metricsfile/network_metrics/, output.key=network   
 ```
+Set output.key to a different value for distinguishing between different data sources
+```
+output.key=cpu  
+output.key=disk  
+output.key=memory   
+output.key=process    
+output.key=network      
+```
+          
+        
 The function of this configuration is according to the configuration of the output.key, 5 different file classification storage.   
