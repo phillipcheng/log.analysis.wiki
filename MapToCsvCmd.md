@@ -20,9 +20,9 @@ v2,3
 ###  Filter Records
 Get the records we need from the source file by adding the following parameters
 
-table.key=Table
-tablename.mapping.exp=originTableName+\"_LOG\"
-tables=SPC_TOKENS_LOG SPC_IMS_PRIDS_LOG
+  table.key=Table
+  tablename.mapping.exp=originTableName+\"_LOG\"
+  tables=SPC_TOKENS_LOG SPC_IMS_PRIDS_LOG
 ```
 "table.key" specifies which field to filter, we get the value of "Table" field as originTableName
 "tablename.mapping.exp" maps the value "originTableName" to a new name. Here originTableName is mapped to originTableName+\"_LOG\"
