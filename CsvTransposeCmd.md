@@ -29,6 +29,7 @@ lcp-1,1,2,3
 The fields of the file: server, A ,B ,C     
 ```
 ###  Parameters Introduction
+```
 1. originTableName    
 Store the origin configured table name or splited table name.  
 2. fieldName   
@@ -49,7 +50,7 @@ according to it, mapping schema field name, to column.name.
 To indicate since where position of the table to start the transpose work. E.g.   
 10. output.filename.exp     
 used to output the result into different files, if not configuration, all expose into single file.  
-
+```
 ###  Sample
 ```
 schema.file=/pde-VVERSIONN/statfile/lib/stat.schema     
