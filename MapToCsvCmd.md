@@ -22,6 +22,7 @@ v2,3
     Table=SPC_TOKENS,EventTimestamp=1489774196219,SPC_MDN=9728375612
     Table=SPC_IMS_PRIDS,EventTimestamp=1489774196224,SPC_MDN=9728321532
     Table=SPC_METOKEN,EventTimestamp=1489774196277,SPC_MDN=9728372321
+
 ###  Filter Records
 Get the records we need from the source file by adding the following parameters
 
@@ -36,6 +37,7 @@ Get the records we need from the source file by adding the following parameters
     Here originTableName is mapped to originTableName+\"_LOG\"
     "tables" shows the filter condition to filter the records we need.
     Here it filters the records meeting "Table" equals SPC_TOKENS or SPC_IMS_PRIDS.
+
 #### Schema file
 a file defined the fields of csv file.
 
@@ -44,6 +46,7 @@ a file defined the fields of csv file.
 ("SPC_TOKENS_LOG" : [ "TABLE_NAME","EVENT_TIME", "SPC_MDN"]) 
 ```
     it defines the fields of csv file: TABLE_NAME,EVENT_TIME,SPC_MDN.
+
 #### define the default value 
 define the default value when the field value is null.
 
@@ -52,6 +55,7 @@ define the default value when the field value is null.
 default.value=blank
 ```
     it will be "default" when the the filed value is null. 
+
 #### chaging the format of value	
 format the value of csv.
 
@@ -60,6 +64,7 @@ format the value of csv.
 SPC_TOKENS_LOG.setWhenExist=SPC_DATE:SPC_TIMESTAMP:"2012-01-01"
 ```
     it will set the value of SPC_DATE to "2012-01-01" if the record meets the condition: "table.equals(SPC_TOKENS)"
+
 ###  Sample 1   
 tables=SPC_TOKENS_LOG<br>
 table.key=Table<br>
