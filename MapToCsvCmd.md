@@ -17,32 +17,17 @@ v1,2<br>
 v2,3   
 
 ###  Parameters Introduction
-#### table name mapping
-User can map table name to a new name.
+###  Filter Records
+Get the records we need from the source file by adding the following parameters
 
-    Example 1:
-```
+table.key=Table
 tablename.mapping.exp=originTableName+\"_LOG\"
-```
-    map the table name to originName_LOG
-#### an array of mapping table name 
-define a array of mapping table name.
-
-    Example 1:
-```
 tables=SPC_TOKENS_LOG SPC_IMS_PRIDS_LOG
 ```
-    there are two new talbe names:SPC_TOKENS_LOG(from SPC_TOKENS),SPC_IMS_PRIDS_LOG(from SPC_IMS_PRIDS)
-#### getting table name from a record 
-to get table name from source file according the key.
-
-    Example 1:
-```
-table.key=Table
-and source record like this: Table=SPC_TOKENS,EventTimestamp=1489774196219,....
-```
-    it will get the table name: SPC_TOKENS
-#### schema file
+"table.key" specifies which field to filter, we get the value of "Table" field as originTableName
+"tablename.mapping.exp" maps the value "originTableName" to a new name. Here originTableName is mapped to originTableName+\"_LOG\"
+"tables" shows the filter condition to filter the records we need. Here it filters the records meeting the the condition the value of "Table" equals SPC_TOKENS SPC_IMS_PRIDS.
+#### Schema file
 a file defined the fields of csv file.
 
     Example 1:
