@@ -29,7 +29,6 @@ lcp-1,0,10,10,0
 lcp-2,0,5,5,0  
 ```
 ###  Parameters Introduction
-```
 ####  Aggregate Configuration
 ```
 1. aggr.op      
