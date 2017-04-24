@@ -30,24 +30,68 @@ lcp-2,0,5,5,0
 ```
 ###  Parameters Introduction
 ```
-1. input.endwithcomma   
-defaultvalue=false  If the end of the data is "," as the end, you need to set it to true.      
-2. aggr.op      
+####  Aggregate Configuration
+```
+1. aggr.op      
 Set the fields that require aggregate operations.      
-3. aggr.groupkey       
+2. aggr.groupkey       
 Set the “group by” key field.     
-4. aggr.groupkey.exp       
+3. aggr.groupkey.exp       
 Set the “group by” key expression.     
-5. aggr.groupkey.exp.type        
-Set the “group by” key expression type.    
+4. aggr.groupkey.exp.type        
+Set the “group by” key expression type
+```
+```
+Example:    
+```
+```
+aggr.groupkey.exp.type=int,date     
+aggr.groupkey.exp.name=schedTimeHour,schedTimeDay     
+aggr.groupkey.exp=var groupFunUtil = Java.type('etl.util.GroupFun'); groupFunUtil.hourEpoch(fields[1])     
+aggr.groupkey.exp=var groupFunUtil = Java.type('etl.util.GroupFun'); groupFunUtil.dayEpoch(fields[1])     
+aggr.groupkey=0;4     
+aggr.op=sum|5-     
+```
+```
+Set the "group by" key field is the first field and the fifth field , the field type, the expression name, the expression type, the expression.  
+Set the aggregate field from the sixth field to the last field.    
+```
+####  table Configuration
+```
 6. old.table      
 the old table name before aggregate.    
 7. new.table     
-the new table name after aggregate.    
-8. join.type      
-Set the join type.  
-9. groupkey.output.flag    
+the new table name after aggregate.
+```
+Example:    
+```
+```
+old.table=SPA_1;SPA_2;SPA_3
+new.table=SPA_merge  
+```
+Set the old table is SPA_1,SPA_2,SPA_3.  
+Set the new table is SPA_merge.   
+```
+####  join.type      
+```
+join.type      
+Set the join type.   
+```
+```
+Example:    
+```
+join.type=left
+```
+Set the join type, left is the left association.
+```
+####  groupkey.output.flag  
+```
+groupkey.output.flag    
 set the “group by” key output flag.  
+```
+```
+Example:    
+```
 ```
 
 ###  Sample1
