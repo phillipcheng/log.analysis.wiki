@@ -3,6 +3,13 @@
 
 ###  Purpose & Brief Description
 User can specify following column operations (Update, Split, Remove) on the fields for each line of the csv file. These operations supported by expressions.Before the operation, user can validation by "row.validation" configkey.
+###  Input/Output
+
+####  Input
+csv files.             
+####  Output
+After processing the CSV file, reference picture .    
+
 ###  Columns Update
 User can merge a range of columns by specifying the merge expression.
 
