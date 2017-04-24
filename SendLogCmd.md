@@ -1,5 +1,5 @@
 ## SendLogCmd
-![](https://raw.githubusercontent.com/phillipcheng/log.analysis/master/bdap-engine/pic/sendlogcmd.png)
+
 
 ###  Purpose & Brief Description
 Send the current job information log to the specified kafka topic.  
