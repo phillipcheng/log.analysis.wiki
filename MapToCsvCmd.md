@@ -17,39 +17,36 @@ v1,2<br>
 v2,3   
 
 ###  Parameters Introduction
-#### table name mapping
-User can map table name to a new name.
 
-    Example 1:
-```
-tablename.mapping.exp=originTableName+\"_LOG\"
-```
-    map the table name to originName_LOG
-#### an array of mapping table name 
-define a array of mapping table name.
+    *NOTE：This is the source file for all of the following examples
+    Table=SPC_TOKENS,EventTimestamp=1489774196219,SPC_MDN=9728375612
+    Table=SPC_IMS_PRIDS,EventTimestamp=1489774196224,SPC_MDN=9728321532
+    Table=SPC_METOKEN,EventTimestamp=1489774196277,SPC_MDN=9728372321*
 
-    Example 1:
-```
-tables=SPC_TOKENS_LOG SPC_IMS_PRIDS_LOG
-```
-    there are two new talbe names:SPC_TOKENS_LOG(from SPC_TOKENS),SPC_IMS_PRIDS_LOG(from SPC_IMS_PRIDS)
-#### getting table name from a record 
-to get table name from source file according the key.
+###  Filter Records
+Get the records we need from the source file by adding the following parameters
 
-    Example 1:
 ```
-table.key=Table
-and source record like this: Table=SPC_TOKENS,EventTimestamp=1489774196219,....
+    table.key=Table
+    tablename.mapping.exp=originTableName+\"_LOG\"
+    tables=SPC_TOKENS_LOG SPC_IMS_PRIDS_LOG
 ```
-    it will get the table name: SPC_TOKENS
-#### schema file
+    "table.key" specifies which field to filter, 
+    we get the value of "Table" field as originTableName
+    "tablename.mapping.exp" maps the value "originTableName" to a new name. 
+    Here originTableName is mapped to originTableName+\"_LOG\"
+    "tables" shows the filter condition to filter the records we need.
+    Here it filters the records meeting "Table" equals SPC_TOKENS or SPC_IMS_PRIDS.
+
+#### Schema file
 a file defined the fields of csv file.
 
-    Example 1:
+    Example spc.schema:
 ```
-part of the spc.schema: ("SPC_TOKENS_LOG" : [ "TABLE_NAME","EVENT_TIME", "SPC_MDN"]) 
+("SPC_TOKENS_LOG" : [ "TABLE_NAME","EVENT_TIME", "SPC_MDN"]) 
 ```
     it defines the fields of csv file: TABLE_NAME,EVENT_TIME,SPC_MDN.
+
 #### define the default value 
 define the default value when the field value is null.
 
@@ -58,6 +55,7 @@ define the default value when the field value is null.
 default.value=blank
 ```
     it will be "default" when the the filed value is null. 
+
 #### chaging the format of value	
 format the value of csv.
 
@@ -66,12 +64,13 @@ format the value of csv.
 SPC_TOKENS_LOG.setWhenExist=SPC_DATE:SPC_TIMESTAMP:"2012-01-01"
 ```
     it will set the value of SPC_DATE to "2012-01-01" if the record meets the condition: "table.equals(SPC_TOKENS)"
+
 ###  Sample 1   
-tables=SPC_TOKENS_LOG
-table.key=Table
-default.value=blank
-table.wildcard=_LOG
-tablename.mapping.exp=originTableName+\"_LOG\"
-table.common.setWhenExist=EVENT_TIMESTAMP:EventTimestamp:groupfun.convertTimeStampToString(record.EventTimestamp\,'YYYY-MM-dd HH:mm:ss'\,'GMT')
+tables=SPC_TOKENS_LOG<br>
+table.key=Table<br>
+default.value=blank<br>
+table.wildcard=_LOG<br>
+tablename.mapping.exp=originTableName+\"_LOG\"<br>
+table.common.setWhenExist=EVENT_TIMESTAMP:EventTimestamp:groupfun.convertTimeStampToString(record.EventTimestamp\,'YYYY-MM-dd HH:mm:ss'\,'GMT')<br>
 
 this converts the SPC_TOKENS records to csv file. it's default value is blank and it formats the EVENT_TIMESTAMP.
