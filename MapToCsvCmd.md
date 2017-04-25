@@ -29,12 +29,11 @@ table.key=Table
 tablename.mapping.exp=originTableName+\"_LOG\"
 tables=SPC_TOKENS_LOG SPC_IMS_PRIDS_LOG
 ```
-    "table.key" specifies which field to filter, 
-    here we get SPC_TOKENS SPC_METOKEN
-    "tablename.mapping.exp" maps the value "originTableName" to a new name. 
-    here we get SPC_TOKENS_LOG SPC_METOKEN_LOG
-    "tables" shows the filter condition to filter the records we need.
-    Here we get the record Table=SPC_TOKENS,EventTimestamp=...
+    "table.key" specifies which field to filter,here the field is "Table"
+    "tablename.mapping.exp" maps the specified field value to value+\"_LOG\".
+    "tables" shows the filter condition.
+    It filter the records which value of "Table" equal "SPC_TOKENS" or "SPC_IMS_PRIDS"
+    Here we get the record: Table=SPC_TOKENS,EventTimestamp=1489774196219,SPC_MDN=9728375612
 #### Schema file
 A file defined the fields of csv file.
 
