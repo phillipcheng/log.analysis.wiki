@@ -23,7 +23,7 @@ v2,3
 ####  Filter Records
 Get the records we need from the source file by adding the following parameters
 
-    Example 1:
+    Example-1:
 ```
 table.key=Table
 tablename.mapping.exp=originTableName+\"_LOG\"
@@ -38,7 +38,7 @@ tables=SPC_TOKENS_LOG SPC_IMS_PRIDS_LOG
 #### The fields of csv file
 Schema file defines the fields of csv file.And we can also define the default value.
 
-    Example spc.schema and default value:
+    Example-spc.schema and default value:
 ```
 ("SPC_TOKENS_LOG" : [ "TABLE_NAME","EVENT_TIME", "SPC_MDN","CONTENT"]) 
 default.value=blank
@@ -51,7 +51,7 @@ default.value=blank
 #### Chaging the format of value	
 Format the value of csv.
 
-    Example 1:
+    Example-1:
 ```
 SPC_TOKENS_LOG.setWhenExist=SPC_DATE:SPC_MDN:"2012-01-01"
 ```
@@ -60,7 +60,7 @@ SPC_TOKENS_LOG.setWhenExist=SPC_DATE:SPC_MDN:"2012-01-01"
     TABLE_NAME, EVENT_TIME,    SPC_MDN,    CONTENT
     SPC_TOKENS, 1489774196219, 2012-01-01, blank
 
-###  Sample all configuration  
+###  Sample-all configuration  
 ####  conf.properties
 tables=SPC_TOKENS_LOG<br>
 table.key=Table<br>
