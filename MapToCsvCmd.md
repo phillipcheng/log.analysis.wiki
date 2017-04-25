@@ -6,12 +6,12 @@ This command converts the file in the key-value format to the CSV file. It can c
 
 ###  Input/Output
 ####  Input
-the source file in the key-value format. <br>
+The source file in the key-value format. <br>
 For example:    
 key1=v1,key2=2<br>
 key1=v2,key2=3
 ####  Output
-the destination csv file.<br>
+The destination csv file.<br>
 For example:<br>
 v1,2<br>
 v2,3   
@@ -44,7 +44,7 @@ A file defined the fields of csv file.
     it defines the fields of csv file: TABLE_NAME,EVENT_TIME,SPC_MDN.
 
 #### Define the default value 
-define the default value when the field value is null.
+Define the default value when the field value is null.
 
     Example 1:
 ```
@@ -53,13 +53,13 @@ default.value=blank
     it will be "default" when the the filed value is null. 
 
 #### Chaging the format of value	
-format the value of csv.
+Format the value of csv.
 
     Example 1:
 ```
-SPC_TOKENS_LOG.setWhenExist=SPC_DATE:SPC_TIMESTAMP:"2012-01-01"
+SPC_TOKENS_LOG.setWhenExist=SPC_DATE:SPC_MDN:"2012-01-01"
 ```
-    it will set the value of SPC_DATE to "2012-01-01" if the record meets the condition: "table.equals(SPC_TOKENS)"
+    It will set the value of SPC_DATE to "2012-01-01" if the record have the field "SPC_MDN"
 
 ###  Sample 1   
 tables=SPC_TOKENS_LOG<br>
