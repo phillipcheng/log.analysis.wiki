@@ -31,7 +31,7 @@ tables=SPC_TOKENS_LOG SPC_IMS_PRIDS_LOG
 ```
     "table.key" specifies which field to filter,here the field is "Table"
     "tablename.mapping.exp" maps the specified field value to value+\"_LOG\".
-    "tables" shows the filter condition.
+    "tables" means only process the selected table.
     It filter the records whose "Table" field value equal "SPC_TOKENS" or "SPC_IMS_PRIDS"
     Accroding to the source file, the result is below:
     Table=SPC_TOKENS,EVENT_TIME=1489774196219,SPC_MDN=9728375612
