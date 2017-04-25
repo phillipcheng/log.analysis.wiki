@@ -32,26 +32,22 @@ tables=SPC_TOKENS_LOG SPC_IMS_PRIDS_LOG
     "table.key" specifies which field to filter,here the field is "Table"
     "tablename.mapping.exp" maps the specified field value to value+\"_LOG\".
     "tables" shows the filter condition.
-    It filter the records which value of "Table" equal "SPC_TOKENS" or "SPC_IMS_PRIDS"
-    Here we get the record: Table=SPC_TOKENS,EventTimestamp=1489774196219,SPC_MDN=9728375612
-#### Schema file
-A file defined the fields of csv file.
+    It filter the records whose "Table" field value equal "SPC_TOKENS" or "SPC_IMS_PRIDS"
+    Accroding to the source file, the result is below:
+    Table=SPC_TOKENS,EVENT_TIME=1489774196219,SPC_MDN=9728375612
+#### The fields of csv file
+Schema file defines the fields of csv file.And we can also define the default value.
 
-    Example spc.schema:
+    Example spc.schema and default value:
 ```
-("SPC_TOKENS_LOG" : [ "TABLE_NAME","EVENT_TIME", "SPC_MDN"]) 
-```
-    it defines the fields of csv file: TABLE_NAME,EVENT_TIME,SPC_MDN.
-
-#### Define the default value 
-Define the default value when the field value is null.
-
-    Example 1:
-```
+("SPC_TOKENS_LOG" : [ "TABLE_NAME","EVENT_TIME", "SPC_MDN","CONTENT"]) 
 default.value=blank
 ```
-    it will be "default" when the the filed value is null. 
-
+    "spc.schema" file defines the fields of csv file: TABLE_NAME,EVENT_TIME,SPC_MDN,CONTENT.
+    "default.value" defines that the default vault is "blank" when the the filed value is null. 
+    Accroding to the source file, the result is below:
+    TABLE_NAME, EVENT_TIME,    SPC_MDN,    CONTENT
+    SPC_TOKENS, 1489774196219, 9728375612, blank
 #### Chaging the format of value	
 Format the value of csv.
 
@@ -60,13 +56,16 @@ Format the value of csv.
 SPC_TOKENS_LOG.setWhenExist=SPC_DATE:SPC_MDN:"2012-01-01"
 ```
     It will set the value of SPC_DATE to "2012-01-01" if the record have the field "SPC_MDN"
+    Accroding to the source file, the result is below:
+    TABLE_NAME, EVENT_TIME,    SPC_MDN,    CONTENT
+    SPC_TOKENS, 1489774196219, 2012-01-01, blank
 
-###  Sample 1   
+###  Sample all configuration  
+####  conf.properties
 tables=SPC_TOKENS_LOG<br>
 table.key=Table<br>
 default.value=blank<br>
-table.wildcard=_LOG<br>
 tablename.mapping.exp=originTableName+\"_LOG\"<br>
-table.common.setWhenExist=EVENT_TIMESTAMP:EventTimestamp:groupfun.convertTimeStampToString(record.EventTimestamp\,'YYYY-MM-dd HH:mm:ss'\,'GMT')<br>
-
-this converts the SPC_TOKENS records to csv file. it's default value is blank and it formats the EVENT_TIMESTAMP.
+SPC_TOKENS_LOG.setWhenExist=SPC_DATE:SPC_MDN:"2012-01-01"<br>
+####  spc.schema
+("SPC_TOKENS_LOG" : [ "TABLE_NAME","EVENT_TIME", "SPC_MDN","CONTENT"]) 
