@@ -6,7 +6,16 @@ the ShellCmd can invoke shell script, it support window/MC/linux OS.
 
 ## Input/Output
 ### Input
-none input data, it depends on shell script to process data.
+In generally, it is configuration file to provide parameter values for command.
+
+**Example 1**
+
+    sftp.host=192.85.247.104,sftp.user=dbadmin,src.file=/data/pde/raw/ch2/PJ281803_CH2.bin,
+
+then the file will be read by line or else, the value will fill command parameters as following,
+
+    "command" : "$pde.home/bin/invoke_tracefilter.sh $pde.home/tmp $name.node/pde $src.file csv fix ses $WFID $sftp.host $sftp.user"
+
 ### Output
 it depends on shell script. 
 
