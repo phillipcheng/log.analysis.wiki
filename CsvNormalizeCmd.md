@@ -27,8 +27,27 @@ At present, it is no custom itself parameters .
 
 `find table name by data file name`
 
+## Sample
+
+below the sample will show how to find table schema define by data file name, then normalize data by table schema.
+### properties file 
+`schema.file=/etltest/csvnorm/schema`
+
+`file.table.map=filename.substring(0\,filename.indexOf('-r-'))`
+
+### schema-index.schema file
+
+`{
+  "tableIdNameMap" : {
+    "MyCore_" : "MyCore_"
+  },
+  "attrIdNameMap" : { },
+  "attrNameMap" : { },
+  "attrTypeMap" : { },
+  "index" : true
+}`
+
 ### define table field
-`Example3`
 
 `"attrNameMap" : {
     "MyCore_" : [ "endTime", "duration", "SubNetwork", "ManagedElement", "Machine", "MyCore", "UUID", "VS.avePerCoreCpuUsage", "VS.peakPerCoreCpuUsage", "VS.xPerCoreCpuUsage", "VS.yPerCoreCpuUsage" ]
@@ -37,7 +56,6 @@ At present, it is no custom itself parameters .
 map table name and attribute name
 
 ### table field type
-`Example4`
 
 `"attrTypeMap" : {
     "MyCore_" : [ {
@@ -55,25 +73,5 @@ map table name and attribute name
     }, ......`
 
 define table field data type as above
-
-
-## Sample
-
-### properties file 
-`schema.file=/etltest/csvnorm/schema`
-
-`file.table.map=filename.substring(0\,filename.indexOf('-r-'))`
-
-### schema-index.schema file
-
-`{
-  "tableIdNameMap" : {
-    "MyCore_" : "MyCore_"
-  },
-  "attrIdNameMap" : { },
-  "attrNameMap" : { },
-  "attrTypeMap" : { },
-  "index" : true
-}`
 
  
