@@ -36,6 +36,7 @@ data will load into database tables.
 5. delimiter.exp
 
     the delimiter will be appended to COPY SQL script, will split different field by it.
+    default value is comma.
     
     Example:
     
