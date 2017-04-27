@@ -176,6 +176,19 @@ from.local=true
 ```
 If set from.local is true,copy files to hdfs from local folder.
 ``` 
+####  merge.mode   
+```                                     
+   #If the configuration is concat, go to merge small files, defaultValue="none".   
+```
+```
+Example:    
+```
+```
+merge.mode=concat
+```
+```
+If the configuration is concat, go to merge small files.
+``` 
 ###  Sample 1   
 ```
 incoming.folder='/pde/rawinput/' + WFID + '/'   
