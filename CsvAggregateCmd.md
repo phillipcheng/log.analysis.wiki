@@ -56,7 +56,8 @@ aggr.op=sum|5-
 ```
 Set the "group by" key field is the first field and the fifth field.     
 The first field is schedTimeHour and the type is int.      
-The fifth field is schedTimeDay  and the type is date.      
+The fifth field is schedTimeDay  and the type is date. 
+According to the expression to deal with the first field and the fifth field.        
 Set the aggregate field from the sixth field to the last field.    
 ```
 ####  table Configuration
