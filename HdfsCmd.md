@@ -10,7 +10,7 @@ Directory
 ####  Output  
 null  
 
-###  Parameters Introduction  
+###  Parameters for sg-process  
 ### rm.folders
 Delete one or more hdfs directories, separated by ",".
 
@@ -18,9 +18,26 @@ Delete one or more hdfs directories, separated by ",".
 ```
 rm.folders='/spc/dumpfile/rawinput/'+WFID,'/spc/dumpfile/truncate/'+WFID
 ```
-    remove two folders for this conf.    
+    remove two folders for this conf. 
+### mkdir.folders
+Create one or more hdfs directories, separated by ",".  
 
-### hdfs.op
+    Example 1:
+```
+mkdir.folders='/abc/' + WFID, '/abcd/' + WFID
+```
+    mkdir two folders for this conf.     
+### mv.from / mv.to
+Move the hdfs file from its original location to the specified location.  
+
+    Example 1:
+```
+mv.from='/abc/abc.txt'  
+mv.to='/abcd/abc.txt'  
+```
+    mv /abc/abc.txt /abcd/abc.txt .  
+###  Parameters for mr/spark  
+###  hdfs.op
 Hdfs operation type.
 
     Example 1:
