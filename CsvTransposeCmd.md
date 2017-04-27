@@ -65,8 +65,8 @@ table.name.mapping.exp="STAT_GROUP_"+originTableName
 field.name.mapping.exp=fieldName.split("_")[1]
 ```
 ```
-Set the table name mapping expression is "STAT_GROUP_"+originTableName.
-Set the field name mapping expression is fieldName.split("_")[1].
+Set the table name mapping expression is "STAT_GROUP_"+originTableName.String "STAT_GROUP_" + originTableName is the schema table name.    
+Set the field name mapping expression is fieldName.split("_")[1].And  it is the schema field name.    
 ```
 ####  split.table.fields
 ```
