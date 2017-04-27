@@ -32,7 +32,7 @@ The fields of the file: server, A ,B ,C
 ####  Field Configuration
 ```
 1.group.fields    
-Group of columns output.
+Group of columns output.After transposition,according to group.fields to do groupby.
 2. column.name.fields & column.value.fields   
 column.name.fields  & column.name.fields appear in pair to indicate which column's value need to transfer to column name and which column's value need to be filled into the new column. 
 ```
@@ -53,9 +53,9 @@ The data is transposed according to the above configuration.
 ####  Table  Configuration
 ```
 1. table.name.mapping.exp    
-according to it, mapping schema table name, to table.name.  
+According to the contents of the expression, to get the schema table name.   
 2. field.name.mapping.exp   
-according to it, mapping schema field name, to column.name.
+According to the contents of the expression, to get the schema field name. 
 ```
 ```
 Example:    
