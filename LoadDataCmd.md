@@ -33,6 +33,13 @@ data will load into database tables.
 4. table.names
 
     database tables name, it may be multiple table and split with comma.
+5. delimiter.exp
+
+    the delimiter will be appended to COPY SQL script, will split different field by it.
+    
+    Example:
+    
+    delimiter.exp="|"
 
 ### table
 Example1:
