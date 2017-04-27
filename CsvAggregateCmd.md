@@ -36,9 +36,11 @@ Set the fields that require aggregate operations.
 2. aggr.groupkey       
 Set the “group by” key field.     
 3. aggr.groupkey.exp       
-Set the “group by” key expression.     
-4. aggr.groupkey.exp.type        
-Set the “group by” key expression type
+According to the expression to deal with the “group by” key field.   
+4. aggr.groupkey.exp.name    
+ The “group by” key field name in the table.    
+5. aggr.groupkey.exp.type        
+The “group by” key field type in the table.    
 ```
 ```
 Example:    
@@ -52,7 +54,9 @@ aggr.groupkey=0;4
 aggr.op=sum|5-     
 ```
 ```
-Set the "group by" key field is the first field and the fifth field , the field type, the expression name, the expression type, the expression.  
+Set the "group by" key field is the first field and the fifth field.     
+The first field is schedTimeHour and the type is int.      
+The fifth field is schedTimeDay  and the type is date.      
 Set the aggregate field from the sixth field to the last field.    
 ```
 ####  table Configuration
