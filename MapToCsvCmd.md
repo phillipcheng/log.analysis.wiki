@@ -44,7 +44,7 @@ Schema file defines the fields of csv file.And we can also define the default va
 default.value=blank
 ```
     "spc.schema" file defines the fields of csv file: TABLE_NAME,EVENT_TIME,SPC_MDN,CONTENT.
-    "default.value" defines that the default vault is "blank" when the the filed value is null. 
+    "default.value" defines that the default vault is "blank" when the filed value is null. 
     Accroding to the source file, the result is below:
     TABLE_NAME, EVENT_TIME,    SPC_MDN,    CONTENT
     SPC_TOKENS, 1489774196219, 9728375612, blank
