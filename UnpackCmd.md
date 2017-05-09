@@ -30,7 +30,7 @@ output the file filter configuration
 output.file.filter='*.csv *.txt'
 ```
     csv txt files will be unpack.  
-### output.file.forma
+### output.file.format
 Output file seq format output 
 
     Example 1:
