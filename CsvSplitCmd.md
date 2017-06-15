@@ -24,7 +24,7 @@ split.keys=5-6
 ```
 **2. split.keys.omit**
 
-whether or not omit, if split.keys.omit=false , then  String.replace('-', '_')
+whether or not omit, if split.keys.omit=true, add the split key
 
 ```
 split.keys.omit=true/false
