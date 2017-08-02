@@ -1,5 +1,5 @@
 ## Xml To Csv Cmd
-![Map To Csv Cmd](https://raw.githubusercontent.com/phillipcheng/log.analysis/master/bdap-engine/pic/maptofile.png)
+![Map To Csv Cmd](https://raw.githubusercontent.com/phillipcheng/log.analysis/master/bdap-engine/pic/xml2csvcmd.png)
 
 ###  Purpose & Brief Description
 This command generates multiple csv files from the xml file according to the configuration
