@@ -2,7 +2,6 @@
 ![Map To Csv Cmd](https://raw.githubusercontent.com/phillipcheng/log.analysis/master/bdap-engine/pic/maptofile.png)
 
 ###  Purpose & Brief Description
-这个命令根据配置会从xml文件生成多个csv文件
 This command generates multiple csv files from the xml file according to the configuration
 
 ###  Input/Output
@@ -43,7 +42,8 @@ TransId,               BeginTime,               code,    MSISDNAvp,	  addrType<b
 LE1F1470226235128038, 2017-02-26T23:51:28.995Z, 8388621, 16173590725, ipv6
 ```
 ###  Extract data by xpath and parameters Introduction
-    We can configure multiple or single output files, and we can configure the field range of each file through xpath
+    We can configure multiple or single output files, and we can configure 
+	the field range of each file through xpath
 ####  The name of csv file Configuration
 ```
 1. tables    
@@ -82,24 +82,78 @@ Set the LRR and Misc public fields xpath are "/MALSTransLog/Trans/TransId" and "
 Set the LRR particular fields xpath are "/MALSTransLog/Trans/LRR/code" and "/MALSTransLog/Trans/LRR/MSISDNAvp"
 Set the Misc particular fields xpath
 ```
-#### Chaging the format of value	
-Format the value of csv.
-
-    Example-1:
+#### Changing the format of value	
 ```
-SPC_TOKENS_LOG.setWhenExist=SPC_DATE:SPC_MDN:"2012-01-01"
+tableName.setWhenExist
+Format the value of csv file having the tableName.
 ```
-    It will set the value of SPC_DATE to "2012-01-01" if the record have the field "SPC_MDN"
-    Accroding to the source file, the result is below:
-    TABLE_NAME, EVENT_TIME,    SPC_MDN,    CONTENT
-    SPC_TOKENS, 1489774196219, 2012-01-01, blank
+```
+Example:    
+```
+```
+LRR.setWhenExist=BeginTime:BeginTime:groupFun.dtStandardize(record.BeginTime\,"yyyy-MM-dd\'T\'HH:mm:ss.SSS\'Z\'");
+Misc.setWhenExist=BeginTime:BeginTime:groupFun.dtStandardize(record.BeginTime\,"yyyy-MM-dd\'T\'HH:mm:ss.SSS\'Z\'");
+```
+```
+Set the timestamp format of the BeginTime of LRR file.
+Set the timestamp format of the BeginTime of Misc file.
+```
+#### Adding a new field	
+```
+tableName.set
+Add a field for the csv having the tableName.
+```
+```
+Example:    
+```
+```
+LRR.set=Site_Id:groupFun.getSubString(filename\,"[\s\S]+?([\d]+)\.[\s\S]*");
+```
+```
+Add a new field "Site_Id" to the LRR file
+```
+#### Root xpath configuration
+```
+node.root.path
+set the root xpath then other xpath configuration should use relative path 
+```
+```
+Example:    
+```
+```
+node.root.path=/MALSTransLog/Trans
+```
+```
+Set the root xpath is /MALSTransLog/Trans
+```
 
-###  Sample-all configuration  
-####  conf.properties
-tables=SPC_TOKENS_LOG<br>
-table.key=Table<br>
-default.value=blank<br>
-tablename.mapping.exp=originTableName+\"_LOG\"<br>
-SPC_TOKENS_LOG.setWhenExist=SPC_DATE:SPC_MDN:"2012-01-01"<br>
-####  spc.schema
-("SPC_TOKENS_LOG" : [ "TABLE_NAME","EVENT_TIME", "SPC_MDN","CONTENT"]) 
+  
+###  Sample1
+```
+node.root.path=/MALSTransLog/Trans
+tables=Trans,LCSAP
+
+common.node.associate=TransId
+common.node.associate=BeginTime
+
+Trans.node.associate=Messages/MLP/EME_LIA/svc_result/eme_lia/eme_pos/msid
+Trans.node.associate=Messages/MLP/EME_LIR/@time
+Trans.node.associate=Messages/MLP/EME_LIA/@time
+Trans.node.associate=Messages/MLP/EME_LIA/svc_result/eme_lia/eme_pos/@pos_method
+Trans.node.associate=Messages/MLP/EME_LIA/svc_result/eme_lia/eme_pos/@result_type
+Trans.node.associate=Messages/MLP/EME_LIA/svc_result/eme_lia/eme_pos/pd/shape/CircularArea/coord/X
+Trans.node.associate=Messages/MLP/EME_LIA/svc_result/eme_lia/eme_pos/pd/shape/CircularArea/coord/Y
+Trans.node.associate=Messages/MLP/EME_LIA/svc_result/eme_lia/eme_pos/pd/shape/CircularArea/radius
+Trans.node.associate=Messages/MLP/EME_LIA/svc_result/eme_lia/NSN_CellIdentity/NSN_utran-cell-id-3gpp
+LCSAP.node.associate=Messages/LCSAP/LocationRequest/IMSI
+LCSAP.node.associate=Messages/LCSAP[@dir='uplink' and LocationRequest[LCSClientType[text()='EmergencyServices']]/MessageType/TypeOfMessage[text()='InitiatingMessage']]/@time
+LCSAP.node.associate=Messages/LCSAP[LocationResponse/MessageType/TypeOfMessage[text()='SuccessfulOutcome']]/@time
+LCSAP.node.associate=Positioning/CandidatePosition/PositionResult/PosMethod
+LCSAP.node.associate=Messages/LCSAP/LocationResponse/MessageType/TypeOfMessage
+LCSAP.node.associate=Messages/LCSAP/LocationResponse/LocationEstimate/EllipsoidPointWithAltitudeAndUncertaintyEllipsoid/GeographicalCoordinates/DegreesOfLatitude
+LCSAP.node.associate=Messages/LCSAP/LocationResponse/LocationEstimate/EllipsoidPointWithAltitudeAndUncertaintyEllipsoid/GeographicalCoordinates/DegreesOfLongitude
+LCSAP.node.associate=Messages/LCSAP/LocationRequest/LCSClientType 
+```
+```
+The function of this configuration is extract data from xml file and generate Trans and LCSAP csv files
+```
