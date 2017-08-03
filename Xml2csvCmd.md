@@ -41,7 +41,7 @@ For example:
 TransId,               BeginTime,               code,    MSISDNAvp,	  addrType<br>
 LE1F1470226235128038, 2017-02-26T23:51:28.995Z, 8388621, 16173590725, ipv6
 ```
-###  Extract data by xpath and parameters Introduction
+###  Parameters Introduction of extraction data by xpath
     We can configure multiple or single output files, and we can configure 
 	the field range of each file through xpath
 ####  The name of csv file Configuration
@@ -127,6 +127,34 @@ node.root.path=/MALSTransLog/Trans
 Set the root xpath is /MALSTransLog/Trans
 ```
 
+###  Parameters Introduction of recursive extraction
+    We can also extract the csv data by recursive method. We can configue the start node ,end node, leaf node. Then it will process the node one by one.
+####  recursive node Configuration
+```
+1. node.start   
+set the start node for the recursive method
+2.node.skip
+set the end node for the recursive method,these nodes will be skiped and discarded. 
+3.node.leafs
+set the leaf node, The entire structure of such a node consists of its child nodes will be transformed into a string
+```
+```
+Example:    
+```
+```
+LRR.node.start=/MALSTransLog/Trans/LRR
+LRR.node.skip=/MALSTransLog/Trans/LRR/version
+LRR.node.skip=/MALSTransLog/Trans/LRR/flags
+Misc.node.start=/MALSTransLog/Trans/Misc
+Misc.node.leafs=/MALSTransLog/Trans/Misc/SuplPush
+```
+```
+Set the LRR start node is /MALSTransLog/Trans/LRR. Recursive method will start from this node.
+Set the LRR skip node is /MALSTransLog/Trans/version.  This node will be discarded.
+Set the LRR skip node is /MALSTransLog/Trans/flags.   This node will be discarded.
+Set the Misc start node.
+Set the Misc leaf node is MALSTransLog/Trans/Misc/SuplPush.   The "SuplPush" node and its child will be transformed into a string.
+```	
   
 ###  Sample1
 ```
