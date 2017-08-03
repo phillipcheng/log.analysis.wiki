@@ -38,7 +38,7 @@ For example:
 The destination csv file.
 ```
 For example:
-TransId,               BeginTime,               code,    MSISDNAvp,	  addrType<br>
+TransId,               BeginTime,               code,    MSISDNAvp,   addrType
 LE1F1470226235128038, 2017-02-26T23:51:28.995Z, 8388621, 16173590725, ipv6
 ```
 ###  Parameters Introduction of extraction data by xpath
